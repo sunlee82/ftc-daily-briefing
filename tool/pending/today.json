@@ -1,0 +1,286 @@
+{
+  "id": "2026-11-29",
+  "date": "2026-11-29",
+  "title": "공정거래위원회 일일동향 (초안 — 23건, 제목 다듬기 필요)",
+  "summary": "항목을 취사선택·순서조정한 뒤 저장하면 Claude Code가 제목/요약을 다듬어 배포합니다.",
+  "competitors": [
+    "공정거래위원회"
+  ],
+  "keywords": [
+    "공정위",
+    "과징금",
+    "현장조사",
+    "담합"
+  ],
+  "items": [
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "2341억 과징금 속에서 맞는 임세령의 2027년",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://weekly.chosun.com/news/articleView.html?idxno=60182",
+      "published_at": "2시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[기획] 대한항공은 왜 마일리지 소멸량을 공개하지 않나",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "http://www.rightknow.co.kr/news/articleView.html?idxno=35490",
+      "published_at": "12시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "미 국무부 \"한국 공정위 공세가 한미동맹 잠재력 훼손\" 이례적 경고",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3766187",
+      "published_at": "15시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "“한국 공정위, 美기업 계속 공격” 쿠팡 제재 ‘맞대응’ 경고…동맹 훼손 주장",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://amp.seoul.co.kr/seoul/20261128500022",
+      "published_at": "15시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "담합",
+      "headline": "고양지역 교복 입찰 담합 의혹…고양시, 진상 규명·재발 방지 촉구",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.betanews.net/article/view/beta202611280020",
+      "published_at": "16시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "존 터너스 애플 CEO, 공정위 아이폰16 'AI 기만광고' 제재 착수…최대 536억원 거론",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.ceojhn.com/news/articleViewAmp.html?idxno=11165",
+      "published_at": "18시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "쿠팡 과징금 1조원 육박…美 대응 검토에 통상 긴장",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.speconomy.com/news/articleView.html?idxno=420505",
+      "published_at": "18시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "‘쿠팡 9000억’ 이유는 관심 없고…\"한국이 약속 어겼다\"",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://news.jtbc.co.kr/video/NB12330202",
+      "published_at": "18시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "담합",
+      "headline": "‘주주 목소리 귀 기울이겠다’던 이재근 KB금융 회장…취임 일주일, ‘소액주주 출입 봉쇄’ 논란",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://newsfield.net/%EC%A3%BC%EC%A3%BC-%EB%AA%A9%EC%86%8C%EB%A6%AC-%EA%B7%80-%EA%B8%B0%EC%9A%B8%EC%9D%B4%EA%B2%A0%EB%8B%A4%EB%8D%98-%EC%9D%B4%EC%9E%AC%EA%B7%BC-kb%EA%B8%88%EC%9C%B5-%ED%9A%8C%EC%9E%A5/",
+      "published_at": "18시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "고양지역 교복 입찰 담합 의혹 수사 의뢰… 고양시 “재정 피해 확인”",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.mygoyang.com/news/articleView.html?idxno=91427",
+      "published_at": "19시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "담합",
+      "headline": "미래에셋·NH·KB·키움·한국투자증권·기업은행·산업은행, 국고채 담합 사건 서울중수청 반독점수사국 배당",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.ceojhn.com/news/articleViewAmp.html?idxno=11150",
+      "published_at": "19시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "공정위, 씨제이프레시웨이 부당 고객유인행위 심의 개시",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.getnews.co.kr/news/articleView.html?idxno=888779",
+      "published_at": "20시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "HD현대중공업, 공정위 과징금 소송 또 승소…대법원 “127억원도 과도”",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "http://www.haesanews.com/news/articleView.html?idxno=153376",
+      "published_at": "20시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "담합",
+      "headline": "일반경제신문 국민매일",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "http://www.busynews.net/n_news/news/view.html?no=29370",
+      "published_at": "20시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "백악관, 쿠팡 과징금에 “약속 위반” 압박…한국 “적법한 결정” 반박",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.hani.co.kr/arti/international/america/1289300.html",
+      "published_at": "21시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "美 “공정위 쿠팡 제재는 미국 기업 공격”… 한미 통상 갈등으로 번지나",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.newscj.com/news/articleView.html?idxno=3452832",
+      "published_at": "22시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "美 국무부 \"공정위 쿠팡 제재는 '공격', 한미동맹 훼손\"",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://news.ikbc.co.kr/article/view/kbc202611280010",
+      "published_at": "22시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "공정위, HD현대중 과징금 127억 재산정…대법 “여전히 과도”",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.newstomato.com/ReadNews.aspx?no=1322205",
+      "published_at": "22시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "아이폰16 AI 기능 4개 제공 지연…애플 부당광고 혐의 심의",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.thepublic.kr/news/articleViewAmp.html?idxno=328779",
+      "published_at": "23시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "미 국무부 “공정위, 미 기업 공격해 한미동맹 훼손…대응 검토”",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://news.kbs.co.kr/news/view.do?ncd=8725087",
+      "published_at": "23시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "담합",
+      "headline": "[이광수 칼럼] 500원 차이, 34개 학교 - 고양 교복에서 사라진 경쟁",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.news8080.com/news/26338",
+      "published_at": "23시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK그룹",
+      "keyword": "공정거래위원회",
+      "headline": "OK금융, 예별손보 인수 앞두고 총수 사법 리스크?…고발 취하 요구 의혹도",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.thepublic.kr/news/articleView.html?idxno=328847",
+      "published_at": "23시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "문어, AI 기반 인테리어 견적서 분석 서비스 공개…계약 전 위험 요소 진단",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.etnews.com/20261127000332",
+      "published_at": "24시간 전"
+    }
+  ],
+  "generated_at": "2026-11-28T23:35:09.657Z",
+  "_meta": {
+    "sources": [
+      "ftc.go.kr(보도자료)",
+      "ftc.go.kr(위원회 소식)",
+      "serper.dev/news"
+    ],
+    "windowHours": {
+      "press": 48,
+      "committee": 168,
+      "news": 24
+    },
+    "gapDays": 1,
+    "committeeCandidates": 5,
+    "boards": {
+      "committee": {
+        "boardsRead": 1,
+        "boardsTotal": 1,
+        "rowsSeen": 10,
+        "matched": 5
+      },
+      "press": {
+        "boardsRead": 2,
+        "boardsTotal": 2,
+        "rowsSeen": 20,
+        "matched": 0
+      }
+    },
+    "affiliateCompanies": 28,
+    "affiliateCollected": 2,
+    "categoryCounts": {
+      "press": 0,
+      "committee": 0,
+      "news": 23
+    },
+    "collected": 30,
+    "deduped": 23,
+    "errors": []
+  }
+}
