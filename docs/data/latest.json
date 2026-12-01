@@ -1,103 +1,55 @@
 {
-  "id": "2026-12-01",
-  "date": "2026-12-01",
-  "title": "핵심인력 영입형 거래도 기업결합 신고 대상…신고요령 개정 시행",
-  "summary": "정유 담합 형사재판서 **SK에너지 팀장** '경쟁사 가격 받아 입금가 올렸다' 인정 — 기소 면한 SK에너지 **과징금** 향방 해설\n인력확보형 거래(**애크하이어**)도 기업결합 신고 대상 — 신고요령 개정 **11월 30일** 시행, 시행 후 체결 계약부터 적용\n대한항공 조사방해 **12월 4일** 전원회의 — 전속고발제 개편 **연내 발의** 추진, 환경성 표시광고 통합 가이드라인 배포",
+  "id": "2026-12-02",
+  "date": "2026-12-02",
+  "title": "정유사 44조 담합 심의 내년으로…SK에너지 등 기한 연장 요청",
+  "summary": "정유사 **44조** 담합 전원회의 심의 **내년**으로 — SK에너지·HD현대오일뱅크 기한 연장 요청(단독)\n**시몬스** 대리점 즉시 계약해지·정가 배상·임의 열람 조항에 **시정명령** — 가구업계 직권조사('25.6) 결과\n기술탈취 과징금 한도 **20억→100억** 위원장 언급 — 한화 공정위 상대 소송 취하, 출판사 **346곳** 제지사 손배소",
   "competitors": [
     "SK에너지",
     "HD현대오일뱅크",
-    "대한항공",
-    "현대로템",
+    "시몬스",
+    "한화",
     "공정거래위원회"
   ],
   "keywords": [
-    "기업결합 신고요령",
-    "인력확보형 거래",
-    "환경성 표시광고 가이드라인",
-    "소비자 AI 역량",
-    "정유 담합 형사재판",
-    "전속고발제 개편",
-    "조사방해"
+    "정유 담합 심의",
+    "대리점법",
+    "시몬스",
+    "기술탈취 과징금",
+    "인쇄용지 담합 손배소",
+    "가맹 생태계",
+    "한화 소송 취하"
   ],
   "items": [
     {
       "category": "press",
       "category_label": "공정위 보도자료",
-      "headline": "기업결합의 신고요령 고시 개정 및 시행",
-      "summary": "핵심인력의 조직적 이전(인력확보형 거래)이 기업결합 신고 대상임을 명확화한 신고요령 고시 **11월 30일** 시행.\n- 조직화된 인력과 그 기술·지식이 사업 핵심 기능을 수행하면 '영업'에 포함 — 양도회사 사업이 **실질 중단**되고 양수회사가 승계하면 '주요부분'\n- 양수금액 요건(양도회사 자산총액 **10%** 이상 또는 **100억원** 이상)은 유지, 라이선스·권리 포기 대가 등 명목 불문·주주 지급분까지 양수금액에 포함\n- 합의 인력 **과반수**가 양수회사에서 업무 개시하면 대금 완납 전이라도 이행행위로 간주 → 사전신고 시점 주의\n- 행정예고(**9월 9일~30일**) 의견 반영, 시행일 이후 체결 계약부터 적용 — 통상의 채용·이직은 신고 대상 아님",
-      "source_url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48292",
-      "published_at": "2026-11-30",
+      "headline": "㈜시몬스의 대리점법 등 위반행위 제재",
+      "summary": "시몬스의 대리점 즉시 계약해지·장비 임의열람·정가 배상·관할법원 조항에 시정명령 부과\n- 대리점 서면실태조사 분석 뒤 **2025년 6월** 가구 대표업체 직권조사 — 시몬스 **4개** 행위 적발, 과징금 없이 시정명령(행위금지·수정삭제·통지명령)\n- 판매가 미준수·임의 할인·타사 제품 전시 등에 사전협의 없는 **즉시 해지** 조항(대리점법 9조①) → 중대 사유만 서면 통보 뒤 해지, 단순 위반은 자진시정 기회\n- 점주 개인 휴대폰·노트북까지 **임의 열람** 서약, 무상 임대 태블릿 분실 시 감가상각 없는 **권장소비자가격** 배상, 서울영업본부 관할법원 지정 → 열람 대상 한정·본인 입회, 잔존가치 배상, 민사소송법 따르도록 수정\n- 2025년 매출 **3,239억**·종업원 760명 — 대리점계약의 불이익 조항 유사 행위 점검·감시 강화 예고",
+      "source_url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48297",
+      "published_at": "2026-12-01",
       "topics": [
-        "merger",
-        "institution"
+        "subcon",
+        "enforce"
       ]
     },
     {
       "category": "press",
       "category_label": "공정위 보도자료",
-      "headline": "환경성 표시광고 통합 가이드라인 배포",
-      "summary": "공정위·기후부, 표시광고법·환경기술산업법에 나뉜 환경성 표시·광고 기준을 한 체계로 묶은 가이드라인 공동 배포.\n- 진실성·명확성·구체성·실증가능성 등 **8가지** 기본원칙, 제품 전과정 환경영향 고려\n- '친환경'·탄소배출·에너지 절감·재활용·생분해·인증마크 등 **13개 유형**별 판단기준·사례\n- 일부 원료·포장재·공정의 효과를 제품 전체·전 과정 효과처럼 표현하면 부당 — 인증마크는 출처·대상·범위 명시\n- 유형별 자율점검표 수록, 개별 위반 여부를 확정하는 기준은 아님(공정위·기후부·에코스퀘어 누리집 게재)",
-      "source_url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48293",
-      "published_at": "2026-11-30",
+      "headline": "가맹 생태계 체질개선 방안 대토론회 개최",
+      "summary": "공정위·동반성장연구소, 가맹점주·본부·학계와 가맹 생태계 체질개선 대토론회 공동 개최\n- **12월 1일** 중기중앙회 상암 DMC홀, 주병기 위원장·정운찬 이사장·중소기업 옴부즈만·국회의원·점주협의회·프랜차이즈협회 참석(**140분**)\n- 외식·편의점 점주, 브랜드 선별·필수품목 구매·광고판촉 협의 애로 공유 — 역량·책임 갖춘 사업자 진입 유도, 본부·점주 실효적 협의 방안 토론\n- 위원장 \"체질개선은 건실함이 곧 경쟁력 되는 시장 만드는 일\" — 점주 협상력 강화·광고판촉 동의절차 정비 등 법 집행·제도개선 지속 방침",
+      "source_url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48298",
+      "published_at": "2026-12-01",
       "topics": [
-        "consumer"
+        "subcon"
       ]
     },
     {
-      "category": "press",
-      "category_label": "공정위 보도자료",
-      "headline": "공정위·소비자원, 소비자의 인공지능(AI) 역량 진단조사 결과 발표",
-      "summary": "공정위·소비자원, 성인 **2,000명** 대상 국내 첫 소비자 AI 역량 진단 — 종합 **62.8점**, 10명 중 7명 거래·정보 문제 경험.\n- 인지 **69.1점**·평가 **59.9점**·활용 **59.3점**, 20대 68.7점 vs 60대 59.8점 — 개인정보 처리 평가 **55.0점** 최저\n- 거래 과정 문제 경험 **70.3%**(선택 자율성 제약 39.2%·가격·거래조건 차별 32.9%), 정보 영역 **73.9%**(교육·안내 부족 43.5%·부당 표시광고 26.9%)\n- 정책수요: AI 가상인물의 추천·보증 사실 명확 표기 **74.5%**, 한계·주의사항 안내 63.5%, 실제 AI 적용 기능 구체 표시 61.5%\n- 공정위, **2027년**부터 AI 가상인물 추천·보증 광고 모니터링·자진시정 유도 — 사업자 정보제공·설명 강화 제도개선 추진",
-      "source_url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48294",
-      "published_at": "2026-11-30",
-      "topics": [
-        "consumer",
-        "platform"
-      ]
-    },
-    {
-      "category": "news",
-      "category_label": "뉴스 보도내용",
-      "headline": "정유사 담합 형사재판서 SK에너지 팀장 \"경쟁사 가격 받아 입금가 올렸다\" 인정",
-      "summary": "경쟁사 가격 정보를 받아 주유소 공급가(입금가) 조정에 반영했다는 실무자의 법정 진술.\n정보교환으로 담합이 성립하는지 다투는 재판의 증인신문 단계(**11월 24일** 시작) — SK에너지·HD현대오일뱅크 **44조** 공정위 심의와 별개 진행.",
-      "source_url": "https://m.hinews.co.kr/view.php?ud=202611301309232841cd8b879b3c_48",
-      "published_at": "19시간 전",
-      "topics": [
-        "cartel",
-        "enforce"
-      ]
-    },
-    {
-      "category": "news",
-      "category_label": "뉴스 보도내용",
-      "headline": "유가 담합 기소 면한 SK에너지, 공정위 과징금도 피할까",
-      "summary": "형사 기소 대상에서 빠진 배경과 공정위 **44조** 심의의 과징금 감면 가능성을 짚은 해설.\n전원회의 심의 기일은 여전히 미확정.",
-      "source_url": "https://www.newsimpact.co.kr/news/articleView.html?idxno=4002447",
-      "published_at": "17시간 전",
-      "topics": [
-        "cartel",
-        "enforce"
-      ]
-    },
-    {
-      "category": "news",
-      "category_label": "뉴스 보도내용",
-      "headline": "공정위, '조사 방해' 대한항공 제재 수순…12월 4일 전원회의",
-      "summary": "현장조사 중 자료 삭제 혐의로 **9월 10일** 심사보고서(대한항공·직원 **3명** 고발 의견) 송부된 사건.\n전원회의에서 고발 등 제재 수위 결정 예정.",
-      "source_url": "http://www.newslock.co.kr/news/articleView.html?idxno=141292",
-      "published_at": "22시간 전",
-      "topics": [
-        "institution",
-        "enforce"
-      ]
-    },
-    {
-      "category": "news",
-      "category_label": "뉴스 보도내용",
-      "headline": "공정위, 전속고발제 개편 연내 발의 추진…중복조사 방지 장치 조율",
-      "summary": "공정위 전속고발권을 손보는 공정거래법 개정안을 **연내** 국회 발의 목표.\n중수청·공소청 수사와 공정위 조사가 겹치지 않도록 중복조사 방지 장치를 관계기관과 조율 중.",
-      "source_url": "https://mobile.newsis.com/view/NISX20261130_0003889269",
-      "published_at": "16시간 전",
+      "category": "committee",
+      "category_label": "위원회 소식",
+      "headline": "2026-12-02 위원회 소식",
+      "summary": "##[주요일정]##\n· **위원장**: 10:00 전원회의 (심판정)\n· **부위원장**: 10:00 전원회의 (심판정)\n\n##[인사발령]##\n· **김장권** 행정사무관 - 조사관리관실 조사교육담당관실 근무를 명함",
+      "source_url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=15&bordCd=5&nttSn=48306",
+      "published_at": "2026-12-01",
       "topics": [
         "institution"
       ]
@@ -105,38 +57,73 @@
     {
       "category": "news",
       "category_label": "뉴스 보도내용",
-      "headline": "담합 책임 '독박' 우려…현대로템 1,303억 소송전",
-      "summary": "담합 책임을 현대로템이 홀로 떠안을 수 있다는 취지의 **1,303억원** 규모 소송전 보도.\n상대방·청구 내용은 헤드라인에서 미확인.",
-      "source_url": "https://biz.sbs.co.kr/article/20000349774",
-      "published_at": "17시간 전",
-      "topics": [
-        "cartel",
-        "enforce"
-      ]
-    },
-    {
-      "category": "news",
-      "category_label": "뉴스 보도내용",
-      "headline": "공정위 현장조사와 변호사-의뢰인 비밀유지권…법무 검토 자료 보호는 문서가 오가는 순간 결정",
-      "summary": "법무 검토 자료가 비밀유지권 보호를 받을지는 문서를 작성·전달하는 단계에서 갈린다는 해설.\n현장조사 때 법률자문 자료의 분리·표시 등 사전 관리 관점 제시(기고).",
-      "source_url": "https://www.mt.co.kr/industry/2026/11/30/2026113014513113865",
-      "published_at": "3시간 전",
-      "topics": [
-        "institution"
-      ]
-    },
-    {
-      "category": "news",
-      "category_label": "뉴스 보도내용",
-      "headline": "중대범죄수사청 개청에 따른 공정거래 형사집행 제도 변화",
-      "summary": "중수청 출범으로 공정거래 사건의 고발·수사·기소 경로가 바뀌는 지점을 정리한 해설.\n공정위 고발 사건의 중수청 반독점수사국 배당(국고채 담합 **7개사**)이 첫 사례.",
-      "source_url": "https://www.legaltimes.co.kr/news/articleView.html?idxno=97325",
+      "headline": "정유사 44조원 담합 심의 내년으로 미뤄져…SK에너지·HD현대오일뱅크 기한 연장 요청",
+      "summary": "두 회사의 기한 연장 요청으로 전원회의 심의가 **내년**으로 넘어감(뉴스핌 단독, 뉴스겟 후속).\n**10월 8일** 심의 개시 뒤 기일 미확정이던 **44조** 사건 — 정유 4사 형사재판은 별개로 증인신문 진행 중.",
+      "source_url": "http://m.newspim.com/news/view/20261130000781",
       "published_at": "23시간 전",
       "topics": [
-        "institution",
+        "cartel",
         "enforce"
+      ]
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "headline": "공정위원장 \"기술탈취 무관용…과징금 한도 20억→100억원 5배로\"",
+      "summary": "기술탈취(기술유용) 과징금 상한을 **20억→100억원**으로 **5배** 올리는 방향을 위원장이 직접 언급.\n추진 형식(법 개정·고시)과 시기는 헤드라인에서 미확인 — 손배소송 자료제출의무제(**내년 9월**)와 별개 조치.",
+      "source_url": "https://www.issueon.co.kr/news/articleView.html?idxno=14536",
+      "published_at": "9시간 전",
+      "topics": [
+        "subcon",
+        "institution"
+      ]
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "headline": "한화, 공정위 상대 소송 취하",
+      "summary": "상표권 사용료 조사 과정의 자료제출명령에 불복해 서울고법에서 다투던 한화가 소송 취하(법률신문) — 취하 대상·사유는 헤드라인에서 미확인.\n같은 날 공정위가 한화 조사 관련 **자료 삭제·조사정보 유출** 의혹에 내부 감찰 착수 보도(오토데일리).",
+      "source_url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230437",
+      "published_at": "14시간 전",
+      "topics": [
+        "group",
+        "enforce"
+      ]
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "headline": "출판사 346곳, 인쇄용지 가격담합 제지사 6곳 상대 공동 손해배상소송 제기",
+      "summary": "출판사 **346곳**이 제지사 **6곳**에 공동 손해배상 청구(교수신문·서울경제 등 종합).\n인쇄업계의 피해 **5,200억** 보상·피해구제기금 요구(**11월**)에 이어 출판계가 민사소송으로 전환.",
+      "source_url": "https://www.yna.co.kr/view/AKR20261201144100005",
+      "published_at": "17시간 전",
+      "topics": [
+        "cartel",
+        "enforce"
+      ]
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "headline": "경기도, 가맹점주단체 활동·분쟁조정 신청 이유로 불이익 준 의혹 가맹본부 공정위 신고",
+      "summary": "점주단체 활동과 분쟁조정 신청을 이유로 가맹점에 불이익을 줬다는 의혹이 대상 — 가맹사업법상 보복조치 해당 여부가 쟁점.\n가맹본부 사명·불이익 내용은 경기도 발표 제목에서 미확인, 지방정부가 가맹 사건을 공정위에 넘긴 사례.",
+      "source_url": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72123",
+      "published_at": "2시간 전",
+      "topics": [
+        "subcon"
+      ]
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "headline": "대방건설, 내부거래 비중 102개 집단 중 1위…자회사 11곳이 8,091억 몰아줘",
+      "summary": "공시집단 내부거래 현황(**11월 20일** 공개)을 토대로 집단별 일감 몰아주기 구조를 짚는 기획 시리즈.\n자회사 **11곳**의 계열 거래 **8,091억**이 비중 1위 근거 — 공정위 조사·처분 사실은 헤드라인에서 미확인.",
+      "source_url": "http://www.dailypop.kr/news/articleView.html?idxno=105093",
+      "published_at": "6시간 전",
+      "topics": [
+        "group"
       ]
     }
   ],
-  "generated_at": "2026-11-30T23:42:04.000Z"
+  "generated_at": "2026-12-01T23:45:43.664Z"
 }
