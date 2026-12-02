@@ -1,0 +1,546 @@
+{
+  "id": "2026-12-03",
+  "date": "2026-12-03",
+  "title": "공정거래위원회 일일동향 (초안 — 49건, 제목 다듬기 필요)",
+  "summary": "항목을 취사선택·순서조정한 뒤 저장하면 Claude Code가 제목/요약을 다듬어 배포합니다.",
+  "competitors": [
+    "공정거래위원회"
+  ],
+  "keywords": [
+    "공정위",
+    "과징금",
+    "현장조사",
+    "담합"
+  ],
+  "items": [
+    {
+      "category": "committee",
+      "category_label": "위원회 소식",
+      "headline": "2026-12-03 위원회 소식",
+      "summary": "(PDF 원문 확인 필요 — 배포 전 Claude Code가 요약)",
+      "source_url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=15&bordCd=5&nttSn=48309",
+      "published_at": "2026-12-02",
+      "pdfPath": "tool/pending/today-pdfs/2026-12-02_2026-12-03_위원회_소식.pdf",
+      "pdfText": "- 1 -\n위원회소식 공정거래위원회 회보 2026-210 (2026. 12. 03. 목)\n【주요일정】\n□ 위 원 장 □ 부위원장\n10:00 정무위 전체회의 (국회) 10:00 정무위 전체회의 (국회)\n14:00 소비자의 날 기념식 (서울)\n자료 제공 및 회보 게재 문의: 운영지원과\n◆ 목 표: 독과점 구조개혁과 공정성장 기반 조성\n◆ 과 제: 민생분야 공정거래질서 확립, 경제주체 간 힘의 불균형 완화, 디지털 시장 혁신 생태계 조성,\n대기업집단 경제력 집중 완화"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK그룹",
+      "keyword": "공정거래위원회",
+      "headline": "삼성전자, 장애인 고용 7.4% 늘렸다…대기업 중 '최다'",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733767",
+      "published_at": "41분 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK그룹",
+      "keyword": "공정거래위원회",
+      "headline": "1위 삼성전자 7.4%·이마트 66.5% 늘었지만 현대차 연속 감소…장애인 고용 '명암'",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304674",
+      "published_at": "1시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK㈜",
+      "keyword": "공정거래위원회",
+      "headline": "현대그린푸드 장애인 고용률 5.30% ‘최고’…이마트 784명·롯데쇼핑 419명",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.newsian.co.kr/news/articleView.html?idxno=102525",
+      "published_at": "1시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK텔레콤",
+      "keyword": "공정거래위원회",
+      "headline": "[5G, 잃어버린 7년] ② 20배 빠르다던 5G…비싼 요금만 5년 강요?",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://it.chosun.com/news/articleViewAmp.html?idxno=3000000002294",
+      "published_at": "2시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK그룹",
+      "keyword": "공정거래위원회",
+      "headline": "초호황 SK하이닉스가 벌어준 ‘효자 수익’…SK 브랜드 사용료 7000억 육박",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://m.sedaily.com/article/20122045",
+      "published_at": "2시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK그룹",
+      "keyword": "공정거래위원회",
+      "headline": "장애인 가장 많이 고용한 대기업 어디?…50대 그룹 살펴보니",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.kyeonggi.com/article/20261203580001",
+      "published_at": "2시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK에코플랜트",
+      "keyword": "공정거래위원회",
+      "headline": "SK, 에코플랜트 '완전자회사' 속도...자본시장법 막차 탄다",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.fetv.co.kr/news/articleView.html?idxno=314650",
+      "published_at": "2시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK텔레콤",
+      "keyword": "공정거래위원회",
+      "headline": "[랭킹연구소] 50대그룹 장애인 고용 순위 상위 TOP10…삼성전자>현대차>SK하이닉스>기아>LG전자>이마트>포스코>KT>롯데쇼핑>삼성SDS 順",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.newsspace.kr/news/article.html?no=17004",
+      "published_at": "3시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK그룹",
+      "keyword": "공정거래위원회",
+      "headline": "대기업 장애인 고용 2년 연속↑…삼성전자, 2천146명으로 최다",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.yna.co.kr/view/AKR20261202168100003",
+      "published_at": "3시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK그룹",
+      "keyword": "공정거래위원회",
+      "headline": "\"삼성전자 1등, 현대차 2등\"…대기업 '깜짝 성적' 뭐길래",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.hankyung.com/article/202612035912g",
+      "published_at": "3시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK그룹",
+      "keyword": "공정거래위원회",
+      "headline": "“역시 삼성전자”…장애인 고용 50대 그룹 주요 계열사 중 ‘최다’",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://m.mk.co.kr/amp/12224441",
+      "published_at": "3시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK그룹",
+      "keyword": "공정거래위원회",
+      "headline": "대기업 장애인 고용 증가율 감소세...삼성전자 2000명대 돌파",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321400",
+      "published_at": "3시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK그룹",
+      "keyword": "공정거래위원회",
+      "headline": "[뉴스 앤 데이터] 50대 그룹 장애인 고용 증가세 둔화…삼성전자 2146명 ‘최다’",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.seoultimes.news/news/article.html?no=2000103015",
+      "published_at": "3시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK㈜",
+      "keyword": "공정거래위원회",
+      "headline": "대기업 장애인 고용 2년 연속 늘었지만…증가율은 3.1%→1.7%",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "http://www.newsroad.co.kr/news/articleViewAmp.html?idxno=68831",
+      "published_at": "3시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK㈜",
+      "keyword": "공정거래위원회",
+      "headline": "대기업 장애인 고용 2년 연속 증가에도 속도 둔화 … 삼성전자 2146명으로 '최다', 현대차는 2년 새 278명 감소",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93086",
+      "published_at": "3시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "'(주)농협유통' 대규모유통업법 위반...공정위, 과징금 42억 부과",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.guminews.net/news/articleView.html?idxno=17941",
+      "published_at": "13시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "납품업체에 관리비용 등 전가… 농협유통 과징금 42.3억 부과",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.segye.com/newsView/20261202516983",
+      "published_at": "13시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "그냥 지나치면 손해! 확 달라진 공정위 신고포상금 제도 총정리 - 영상 | 멀티미디어",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://m.korea.kr/multi/mediaNewsView.do?newsId=148974910&pageIndex=1&repCode_M=",
+      "published_at": "14시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK에너지",
+      "keyword": "공정거래위원회",
+      "headline": "에스케이이터닉스, 환희1호 외 112건 솔라닉스칠호에 1407억3500만원 양도 결정",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=720136",
+      "published_at": "14시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "\"공정위 무리한 과징금, 국민 부담 키울 수도\" 전문가들 우려",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.mt.co.kr/amp/living/2026/12/02/2026120217454172242",
+      "published_at": "15시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "‘호카 판권 교체’ 공정위 칼 빼들까…거래상 지위·가격 개입 여부 촉각",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.etoday.co.kr/news/view/2656033",
+      "published_at": "15시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "납품대금 일찍 주며 이자 뗀 ‘농협유통’…공정위, 과징금 42억 부과",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.mydaily.co.kr/page/view/2026120217180126014",
+      "published_at": "15시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "공정위, 농협유통에 과징금 42억 부과...\"납품대금 공제·물류수수료 부당 수취\"",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.news2day.co.kr/article/20261202500361",
+      "published_at": "15시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "한화·공정위 '현장조사' 소송 마침표…집행정지 효력 소멸",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.bloter.net/news/articleView.html?idxno=680273",
+      "published_at": "15시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "공정위, 한화 소송 취하 동의",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230469",
+      "published_at": "16시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "이쯤되면 낙품업체 '착취' … 하나로마트 '선지급 이자 내라'",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.safetimes.co.kr/news/articleViewAmp.html?idxno=248167",
+      "published_at": "16시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "공정위, 승강기업체 4곳 현장조사...입찰담합 의혹",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "http://www.newslock.co.kr/news/articleView.html?idxno=141586",
+      "published_at": "16시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK텔레콤",
+      "keyword": "공정거래위원회",
+      "headline": "[유효상 칼럼] 왜 과징금의 목적이 '처벌'이 되면 안 될까",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.mt.co.kr/opinion/2026/12/01/2026112613270798316",
+      "published_at": "16시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK텔레콤",
+      "keyword": "공정거래위원회",
+      "headline": "한국서 매출 90% 이상 올리는 쿠팡…美기업 탄압 주장, 근거 따져보니",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.ppss.kr/news/articleView.html?idxno=324457",
+      "published_at": "16시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK실트론",
+      "keyword": "공정거래위원회",
+      "headline": "유진그룹의 다올증권 인수, 옛 저축은행 되찾는다",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.sidae.com/article/2026120214245690057",
+      "published_at": "16시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "대형마트·가맹본부 '갑질', 공정위 안거치고 중단 청구 길 열린다",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://mobile.newsis.com/view/NISX20261202_0003892638",
+      "published_at": "17시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "시몬스 대리점 계약 손질…공정위, 즉시 해지 조항 제동",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.speconomy.com/news/articleView.html?idxno=420635",
+      "published_at": "17시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "공정위, 농협유통 과징금 제재",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.viva100.com/article/20261202500901",
+      "published_at": "17시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "'입찰 담합' 의혹...공정위, 엘리베이터 업체 4곳 현장조사 착수",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.pointe.co.kr/news/articleView.html?idxno=88770",
+      "published_at": "17시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "공정위, 엘리베이터 업계 '입찰 담합' 의혹 현장조사",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629008",
+      "published_at": "17시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "담합",
+      "headline": "공정위, 엘리베이터 4개사 신규 설치 입찰 담합 의혹 조사",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.delighti.co.kr/news/articleView.html?idxno=126082",
+      "published_at": "17시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK이노베이션",
+      "keyword": "공정거래위원회",
+      "headline": "한화·DL·롯데·여천NCC 이사회 임박…내년 4월 여수 통합社 출범 목표",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.investchosun.com/m/article.html?contid=2026120280155",
+      "published_at": "17시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "공정위, 납품대금 선지급하며 이자 떼간 하나로마트에 과징금 42억 부과",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.kyeonggi.com/article/20261202580273",
+      "published_at": "18시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "공정위, 주요 승강기 업체 현장조사…담합 의혹",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.m-i.kr/news/articleView.html?idxno=2026142",
+      "published_at": "18시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "공정위, 현대엘리베이터 등 4곳 입찰담합 의혹 현장조사 |",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4447685",
+      "published_at": "18시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "공정위, 주요 엘리베이터 업체 현장조사…신규 설치 입찰 담합 의혹",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://news.kbs.co.kr/news/view.do?ncd=8728219",
+      "published_at": "18시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "제23회 모의 공정위 경연대회 개최",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://go.seoul.co.kr/news/prnewsView.php?id=388230&section=success_story&page=1155",
+      "published_at": "20시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "\"국고채 담합, 다시 없는 기회\"…로펌들 막판 수임 혈투 |",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4447659",
+      "published_at": "20시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "납품대금 선지급 이자 뗀 농협유통에 과징금 42억…공정위 첫 '감액' 판단",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261202_0003892233",
+      "published_at": "21시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "[단독] 공정위, 주요 엘리베이터 업체 입찰담합 혐의 현장조사",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.hani.co.kr/arti/economy/economy_general/1290129.html",
+      "published_at": "21시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "공정위, 엘리베이터 업체 현장조사…신규 설치 입찰 담합 의혹",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://mobile.newsis.com/view/NISX20261202_0003892339",
+      "published_at": "21시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "담합",
+      "headline": "李가 치켜세운 '담합 수사' … 몸집 키운 중수청과 공정위, 주도권 다툼 재연되나",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://biz.newdaily.co.kr/site/data/html/2026/12/02/2026120250139.amp.html",
+      "published_at": "21시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK텔레콤",
+      "keyword": "공정거래위원회",
+      "headline": "'5G 단독모드' 전국망 상용화···이통 3사, 접속 안정성이 관건",
+      "summary": "(요약 없음 — 원문 확인 필요)",
+      "source_url": "https://www.seoulfn.com/news/articleView.html?idxno=644509",
+      "published_at": "23시간 전"
+    }
+  ],
+  "generated_at": "2026-12-02T23:35:07.937Z",
+  "_meta": {
+    "sources": [
+      "ftc.go.kr(보도자료)",
+      "ftc.go.kr(위원회 소식)",
+      "serper.dev/news"
+    ],
+    "windowHours": {
+      "press": 48,
+      "committee": 168,
+      "news": 24
+    },
+    "gapDays": 1,
+    "committeeCandidates": 4,
+    "boards": {
+      "committee": {
+        "boardsRead": 1,
+        "boardsTotal": 1,
+        "rowsSeen": 10,
+        "matched": 4
+      },
+      "press": {
+        "boardsRead": 2,
+        "boardsTotal": 2,
+        "rowsSeen": 20,
+        "matched": 0
+      }
+    },
+    "affiliateCompanies": 28,
+    "affiliateCollected": 31,
+    "categoryCounts": {
+      "press": 0,
+      "committee": 1,
+      "news": 48
+    },
+    "collected": 71,
+    "deduped": 48,
+    "errors": []
+  }
+}
