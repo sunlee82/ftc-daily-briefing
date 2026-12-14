@@ -1,7 +1,7 @@
 // ┌─────────────────────────────────────────────────────────────────────┐
 // │  완전 자동 파이프라인의 "수집" 담당. GitHub Actions가 평일 아침마다    │
 // │  이 스크립트를 실행한다. Claude API는 쓰지 않는다(키 불필요) —         │
-// │  ftc.go.kr 게시판 스크래핑(collectFtcBoard.js)과 serper.dev 뉴스검색   │
+// │  ftc.go.kr 게시판 스크래핑(collectFtcBoard.js)과 네이버 뉴스검색        │
 // │  (collect.js)만 사용한다.                                              │
 // │                                                                        │
 // │  ftc.go.kr 게시판(보도자료·위원회 소식)은 등록일 기준 최근 48시간,     │
@@ -101,7 +101,7 @@ const WINDOW_HOURS_PRESS_BASE = 48;
 // 창을 넓혀도 필터가 하나만 남기므로 엉뚱한 날에 실리거나 PDF가 불어나지 않는다.
 // (연휴가 길어 다음 영업일이 며칠 뒤여도 7일이면 충분히 닿는다)
 const WINDOW_HOURS_COMMITTEE = 168;
-// 뉴스 검색(serper.dev)은 날짜 문자열 비교가 아니라 검색 API 자체의 최신순 결과라
+// 뉴스 검색(네이버, 2026-12-14 serper에서 교체)은 게시 시각("N시간 전")으로 창을 거르므로
 // 이 문제가 없어 그대로 24시간 유지.
 const WINDOW_HOURS_NEWS_BASE = 24;
 
@@ -215,7 +215,7 @@ async function main() {
     items,
     generated_at: new Date().toISOString(),
     _meta: {
-      sources: ["ftc.go.kr(보도자료)", "ftc.go.kr(위원회 소식)", "serper.dev/news"],
+      sources: ["ftc.go.kr(보도자료)", "ftc.go.kr(위원회 소식)", "search.naver.com(뉴스)"],
       windowHours: { press: WINDOW_HOURS_PRESS, committee: WINDOW_HOURS_COMMITTEE, news: WINDOW_HOURS_NEWS },
       gapDays: GAP_DAYS,
       committeeCandidates: committeeAll.length,
