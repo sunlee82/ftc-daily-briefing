@@ -1,0 +1,376 @@
+{
+  "id": "2026-12-21",
+  "date": "2026-12-21",
+  "title": "공정거래위원회 일일동향 (초안 — 32건, 제목 다듬기 필요)",
+  "summary": "항목을 취사선택·순서조정한 뒤 저장하면 Claude Code가 제목/요약을 다듬어 배포합니다.",
+  "competitors": [
+    "공정거래위원회"
+  ],
+  "keywords": [
+    "공정위",
+    "과징금",
+    "현장조사",
+    "담합"
+  ],
+  "items": [
+    {
+      "category": "committee",
+      "category_label": "위원회 소식",
+      "headline": "2026-12-21 위원회 소식",
+      "summary": "(PDF 원문 확인 필요 — 배포 전 Claude Code가 요약)",
+      "source_url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=15&bordCd=5&nttSn=48370",
+      "published_at": "2026-12-18",
+      "pdfPath": "tool/pending/today-pdfs/2026-12-18_2026-12-21_위원회_소식.pdf",
+      "pdfText": "- 1 -\n위원회소식 공정거래위원회 회보 2026-221(2026. 12. 21. 월)\n【주요일정】\n□ 위 원 장 □ 부위원장\n14:00 제 18 차 소비자정책위원회 (서울)\n◆ 목 표: 독과점 구조개혁과 공정성장 기반 조성\n◆ 과 제: 민생분야 공정거래질서 확립, 경제주체 간 힘의 불균형 완화, 디지털 시장 혁신 생태계 조성,\n대기업집단 경제력 집중 완화\n- 2 -\n【인사발령】\n□ 운영지원과 -16434 (4186) 2026. 12. 7.\n수신 각국 (과) 장 및 지방사무소\n발신 운영지원과\n제목 인사발령\n다음과 같이 발령되었으므로 통지합니다.\n공정거래위원회\n서기관 김진업\n「 공무원임용령 」 제 41 조 제 1 항 제 4 호에 따라 미국 Nelson Mullins Riley & Scarborough\nLLP 로의 국외훈련 파견을 명함 (파견기간: 2026. 12. 20. ~ 2027. 10. 28.)\n2026. 12. 20.\n공정거래위원회위원장. 끝.\n□ 운영지원과 -15813 (4181) 2026. 11. 25.\n수신 각국 (과) 장 및 지방사무소\n발신 운영지원과\n제목 인사발령\n다음과 같이 발령되었으므로 통지합니다.\n공정거래위원회\n서기관 오상철\n기획조정관실 고객지원담당관실 지원근무를 해제함\n공무원임용령 제 41 조 제 1 항 제 4 호에 따라 퇴직준비교육 파견근무를 명함\n(기간: 2026. 12. 19. ~ 2027. 6. 30.)\n2026. 12. 19.\n공정거래위원회위원장. 끝.\n- 3 -\n□ 운영지원과 - (4182) 2026. 12. 18\n수신 각국 (과) 장 및 지방사무소\n발신 운영지원과\n제목 인사발령\n다음과 같이 발령되었으므로 통지합니다.\n공정거래위원회\n행정주사 김병수\n서울지방공정거래사무소 사전심사팀 근무를 명함\n2026. 12. 21.\n공정거래위원회위원장. 끝.\n□ 운영지원과 -17022 (4189) 2026. 12. 15.\n수신 각국 (과) 장 및 지방사무소\n발신 운영지원과\n제목 인사발령\n다음과 같이 발령되었으므로 통지합니다.\n최진환\n행정서기보 (일반임기제) 에 임함\n공정거래위원회 근무를 명함\n조사관리관실 조사총괄담당관실 근무를 명함\n(기간: 2026. 12. 21. ~ 2028. 12. 20.)\n2026. 12. 21.\n공정거래위원회위원장. 끝.\n자료 제공 및 회보 게재 문의: 운영지원과"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "담합",
+      "headline": "중기중앙회, '2026년 제2차 공정거래활성화위원회' 개최",
+      "summary": "중소기업중앙회(회장 김기문)는 12월 18일 여의도 중기중앙회에서 '2026년 제2차 공정거래활성화위원회'를 개최했다고 밝혔다. 2026년 제2차... 회의에서는 백광현 법무법인바른 변호사가 실제 조사·제재 사례를 바탕으로 사업자단체의 부당한 공동행위 유형과 사업 과정에서 주의해야 할 사항 등 중소기업 담합...",
+      "source_url": "http://www.snmnews.com/news/articleView.html?idxno=578980",
+      "published_at": "17분 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "상장 무산된 현대엔지니어링, '현대차 공장·전력' 완수에 생존 달렸다",
+      "summary": "지난 14일 공정거래위원회가 현대엔지니어링을 비롯한 주요 대형 건설사의 정비사업 수주 비리 의혹과 관련해 현장조사에 착수하면서 경영 불확실성이 커지고 있다. 지난달 6일 현대엔지니어링이 시공 중인 경남 양산의 아파트 현장에서 발생한 하청 노동자 사망 사고까지 겹쳐 부담이 가중되는 모양새다....",
+      "source_url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725303",
+      "published_at": "25분 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[기획] '주인 없는 KAI', 구주 매각만으론 못 푼다…새 자본·고용 보장...",
+      "summary": "한화그룹은 지분을 15.89%까지 늘려 2대 주주에 올랐고, 공정거래위원회는 지난 8월 31일 이를 승인했다. 황기연 수출입은행장은 지난 10월 20일... 수직계열화에 따른 독과점 우려는 공정위 시정조치로 관리하고 있다. 공정위는 2023년 4월 한화오션 결합을 승인하며 함정 부품 견적의 부당 가격 차별, 경쟁사의...",
+      "source_url": "http://www.rightknow.co.kr/news/articleView.html?idxno=35604",
+      "published_at": "29분 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[기업 DNA 대해부] 무신사 ② '10조 IPO' 문턱서 멈춘 시계···'라펠·직...",
+      "summary": "지난 9월 입점 브랜드의 타 플랫폼 거래를 제한했다는 의혹에 대해 공정거래위원회로부터 현장조사 2년 만에 무혐의 처분을 받아냈고, 이달 1일에는 유통산업주간에서 상생·협력 문화 확산 공로로 산업통상부 장관상까지 수상하며 서사에 힘을 싣는 듯 했지만 또 다른 공정위 조사라는 그림자는 아직 걷히지...",
+      "source_url": "https://www.smartbizn.com/news/articleView.html?idxno=162642",
+      "published_at": "35분 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[2026 10대 뉴스] 수출 1조달러 시대···반도체 호황에 가려진 양극화",
+      "summary": "에너지·원자재 가격과 해상 운임이 오르면서 제조업 전반의 비용 부담이 커졌고, 공정거래위원회의 담합 제재까지 더해졌다. 국제유가는 1월 초... 공정위는 10월 SK에너지와 현대오일뱅크의 석유 가격 담합 심의에 착수했다. 정유 4사의 담합 규모는 14조2000억원으로 산정돼 과징금이 2조원을 넘을 수...",
+      "source_url": "https://www.seoulfn.com/news/articleView.html?idxno=645986",
+      "published_at": "35분 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "\"민생\" 앞세웠지만...국민에 날아든 '정쟁 청구서', 피해 다 떠안는다",
+      "summary": "현행법상 불공정행위로 피해를 본 가맹점주는 공정거래위원회에 신고하거나 손해배상 소송을 제기하는 방식으로 구제받을 수 있다. 그러나 공정위의 조사와 처분, 법원의 판결까지 상당한 시간이 걸리는 데다 구제 절차가 진행되는 동안에도 피해가 이어질 수 있다는 한계가 있다. 여야는 피해 사업자가 법원에...",
+      "source_url": "https://www.mt.co.kr/politics/2026/12/21/2026122018383955352",
+      "published_at": "1시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[무신사 대 올리브영] [무신사] 체급차 지우는 '1등 때리기'…몸값 두배...",
+      "summary": "18일 유통업계에 따르면 공정거래위원회는 지난 15일과 16일 이틀에 걸쳐 무신사, CJ올리브영 관계자들을 대상으로 면담을 진행했다. 이번 면담은... 무신사 관계자는 “공정위 조사와 관련해서는 자료 제출 등 요청에 따르면서 적극적으로 협조하고 있다”며 “마케팅 측면에서는 연말까지 현재 진행 중인...",
+      "source_url": "https://dealsite.co.kr/articles/174885",
+      "published_at": "1시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[Who Is ?] 이동채 에코프로 상임고문",
+      "summary": "공정거래위원회는 2022년 2월11일 독점규제 및 공정거래에 관한 법률 제2조 제7호 및 같은 법 시행령 제3조에 의거해 에코프로가 지주회사 기준을... 에코프로그룹은 2023년 처음 공정위가 지정하는 공시집단이 됐다. 2025년 재계 서열은 55위를 기록했다. △에코프로그룹 계열사 상장 이동채는 창업 10년 만에...",
+      "source_url": "https://www.businesspost.co.kr/BP?command=article_view&num=454340",
+      "published_at": "1시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[격변 2026] 악재·호재 공존한 1년…달라진 식품·외식업계 생존 공식",
+      "summary": "◇원재료 담합 사건에 포장재 대란 쇼크 올해 디저트 열풍과 스타벅스 마케팅 논란이 소비자의 주요 관심사였다면, 식품업계 전반을 덮친 거대 쟁점은 주요 원재료 업체들의 가격 담합과 공정거래위원회의 대규모 과징금 제재, 국제 정세에 따른 공급망 불안이었다. 앞서 공정위는 올해 2월 CJ제일제당...",
+      "source_url": "https://www.dailian.co.kr/news/view/1728596/?sc=Naver",
+      "published_at": "1시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "[더벨][2027 HD현대 프리뷰] 미국 바다 열었지만…캐시카우 정유는 변곡...",
+      "summary": "정유사 담합 사건의 공정거래위원회 과징금도 남은 부담이다. 클로드로 생성한 AI 이미지 빈자리를 메울 후보는 에너지 공급망 재편이 만든 새 수요다. 중동 리스크로 에너지 수입국들이 공급처를 넓히면서 미국 LNG 프로젝트가 잇따라 최종투자결정(FID)을 내렸다. 올해 10월까지 대형 LNG운반선...",
+      "source_url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171434282640107888",
+      "published_at": "1시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "일룸 제재가 쏘아 올린 '사다리차 비용'…공공주택도 사정권?",
+      "summary": "20일 공정거래위원회에 따르면 일룸은 2021년 1월부터 지난달까지 고객이 사다리차 비용 부담을 거부한 71건, 총 488만7000원을 대리점 귀책으로 일괄 간주해 위탁판매 수수료에서 상계했다. 계약서에 고객 부담으로 명시된 비용을 거부 사유도 따지지 않고 정산 시스템으로 41개 대리점에 물린 것이다. 공정위는...",
+      "source_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612201235033020057",
+      "published_at": "2시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "최윤범 사면초가, 사정기관 6건 정조준",
+      "summary": "경제 검찰로 불리는 공정거래위원회도 상호출자 왜곡과 공정거래법 위반 여부를 검토하고 있다. 서울남부지방공소청은 자본시장법과 공정거래법 위반... 공정위는 상호주 형성과 의결권 제한에 대한 조사를 마쳤다고 알려졌다. 심사보고서를 발송했으니 제재 여부가 초읽기에 들어간 셈이다....",
+      "source_url": "https://m.skyedaily.com/news_view.html?ID=316495",
+      "published_at": "2시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "제약업계, 윤리경영 강화…공정위 CP 평가서 확인",
+      "summary": "최근 공정거래위원회가 주관한 '2026년 공정거래 자율준수 프로그램(CP) 등급평가'에서 종근당을 비롯해 동아에스티, 보령, HK이노엔, GC녹십자웰빙 등 5개사가 AA등급을 획득했다. 또한 대화제약, 셀트리온제약, 제일파마홀딩스, 코오롱제약 4개사가 A등급을 받으며 CP 우수기업에 이름을 올렸다....",
+      "source_url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019330",
+      "published_at": "2시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "사법리스크에 발목… ‘성장 골든타임’ 놓칠라",
+      "summary": "앞서 지난해 5월 서울고법도 콜 몰아주기 사건과 관련해 공정거래위원회가 부과한 271억원의 과징금과 시정명령을 취소하라고 판결했다. 경쟁 가맹택시 ‘콜 차단’ 의혹을 둘러싼 법적 공방은 진행 중이다. 류긍선 대표 등 경영진은 공정거래법 위반 혐의로 기소됐고, 지난 18일 첫 증인신문이 진행됐다....",
+      "source_url": "https://www.segye.com/newsView/20261220508344?OutUrl=naver",
+      "published_at": "2시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "[2026결산/플랫폼] 검색·메신저의 변신…AI로 다시 짜는 플랫폼 판도",
+      "summary": "디지털 금융으로 사업 영역을 넓히기 위한 네이버파이낸셜과 두나무의 기업결합은 지난달 공정거래위원회 심의 단계에 진입했다. ◆구글 지도 반출... 여기에 지난 9월 시행된 개정 개인정보 보호법으로 중대한 위반행위에 대한 과징금 상한이 법정 요건에 따라 전체 매출액의 최대 10%로 높아지는 등 이용자...",
+      "source_url": "https://www.ddaily.co.kr/page/view/2026121212551311949",
+      "published_at": "2시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "자기자본 1위, 제재공시도 최다…김성환號 한국투자증권",
+      "summary": "공정거래위원회의 국고채 입찰 담합 제재에 이어 퇴직연금 상품 수익률 담합 의혹까지 불거지면서 내부통제 역량이 경영 과제로 부상했다. ◆금감원... 기관에 부과된 과징금과 과태료는 한국투자증권이 101억9780만원으로 조사 대상 6개사 전체 금액(239억3050만원)의 42.6%를 차지했다. 금전제재의 대부분은...",
+      "source_url": "https://www.press9.kr/news/articleView.html?idxno=90408",
+      "published_at": "2시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "[단독]공정위, 디지털 기술탈취 전담팀 만든다…전기·전자·ICT 조사 강...",
+      "summary": "공정거래위원회가 전기·전자·정보통신(ICT) 분야의 기술 탈취를 전담하는 조사 조직을 신설한다. 제조업 중심의 기술 탈취 조사 체계를 이원화해 디지털... 하도급법 위반 여부를 조사하고 시정조치와 과징금 부과, 이행 여부 확인 등 후속 업무도 담당한다. 기존 기술유용조사과에서 조사 중인 사건도 분야에...",
+      "source_url": "https://www.edaily.co.kr/News/Read?newsId=01111926645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "published_at": "3시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "HMM, 첫 공정거래 자율준수 프로그램 평가서 'AA' 등급 획득",
+      "summary": "공정거래위원회는 기업의 공정거래 자율준수 프로그램 구축 현황, 전파와 확산, 운영 실적, 평가와 개선 노력 등을 종합적으로 심사해 등급을 부여하고 있다. 'AA' 등급 이상 우수기업에는 관련 기준에 따라 과징금과 시정조치 감경, 직권조사 면제 등 인센티브가 제공된다. HMM은 공정거래 자율준수...",
+      "source_url": "https://www.klnews.co.kr/news/articleView.html?idxno=324170",
+      "published_at": "7시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK㈜",
+      "keyword": "공정거래위원회",
+      "headline": "러트닉은 참석, 김정관은 도쿄행… 시작부터 이상했다",
+      "summary": "청와대는 삼성전자와 SK하이닉스의 미국 반도체 투자를 부각했지만, 대규모 민간 투자가 미국의 통상 압박을 누그러뜨리는 지렛대로 작동하지는 못했다.... 공정거래위원회가 국내에서 온라인 플랫폼 규제를 강화하려 하는 사이 박 본부장이 쿠팡·구글 등 미국 기업 차별 논란을 풀러 미 의회까지 찾아가는...",
+      "source_url": "https://www.chosun.com/economy/industry-company/2026/12/21/TLONRMDZFRGALJBWM26OUNBRLI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "published_at": "7시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK 계열사",
+      "keyword": "공정거래위원회",
+      "headline": "[이용약관] 10장. 카카오는 공짜인 적이 없다",
+      "summary": "공정거래위원회(공정위)는 2023년 1월 12일 온라인 플랫폼 심사지침을 시행했다. 무료 서비스라도 광고와 개인정보로 수익을 얻으면 이용자와 사업자... 계열사는 2025년 115개에서 2026년 93개가 되었다. 김범수 창업자는 11월 27일 SM엔터테인먼트 시세조종 혐의의 무죄가 확정되었다. 사법 판단은 끝났다....",
+      "source_url": "https://www.ilemonde.com/news/articleView.html?idxno=31245",
+      "published_at": "11시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "담합",
+      "headline": "[기자회견] \"집단소송법,언제까지 미룰 건가?\" 경실련, 제정 촉구",
+      "summary": "열고, 공정거래위원회 행정제재의 실효성 분석 결과와 경제·경영 전문가 100인 선언문을 발표했다. 회견에는 방효창 경실련 정책위원장, 양혁승 경실련 공동대표, 김성달 사무총장 등이 참석했다. 경실련은 \"쿠팡·이동통신사·금융회사의 대규모 개인정보 유출과 가습기살균제 참사, 차량 화재, 생필품 담합...",
+      "source_url": "http://www.nongaek.com/news/articleView.html?idxno=97939",
+      "published_at": "12시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK 계열사",
+      "keyword": "공정거래위원회",
+      "headline": "장기렌터카 규제 완화…금융사, 시장 판 흔든다",
+      "summary": "실제 공정거래위원회가 2024년 조사한 장기렌터카 시장점유율을 전문 렌터카 업체인 롯데렌탈이 21.8%로 1위, SK렌터카가 16.5%로 2위였다. 금융사 중에서는... 자동차 할부금융과 리스, 장기렌터카를 고객의 소득과 이용 목적에 맞춰 선택할 수 있도록 하고, 카드 할인이나 금융지주 계열사의 다양한 서비스를...",
+      "source_url": "https://www.mk.co.kr/article/12238571",
+      "published_at": "17시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "담합",
+      "headline": "서울 자치구 금고 ‘단독입찰’ 반복…KB국민·신한·우리은행 ‘구역 ...",
+      "summary": "반면, 공정거래위원회는 담합으로 보기 어렵다는 입장을 내놓으면서 과거 공정위의 담합 사건 처리 과정에서 불거졌던 검증 부실과 비위 행위 논란까지 다시 거론되며 감독의 실효성을 둘러싼 의문이 커지고 있다. 20일 경기신문 취재를 종합하면, 신한은행은 2018년부터 2026년 구금고 입찰 과정에서 단독입찰로...",
+      "source_url": "https://www.kgnews.co.kr/news/article.html?no=924494",
+      "published_at": "18시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "치킨 중량표시제 1년…표시는 했지만 '양 줄이기' 못 막았다",
+      "summary": "공정거래위원회는 지난 10월 bhc와 BBQ, 교촌치킨 본사를 대상으로 가격 담합 의혹과 관련한 현장조사를 진행했다. 치킨업계는 닭고기 시세만으로 판매가격의 적정성을 판단하기는 어렵다는 입장이다. 시중 닭고기 가격과 가맹본부의 실제 매입가격, 가맹점에 공급되는 원료육 가격이 서로 다른 데다...",
+      "source_url": "https://www.m-i.kr/news/articleView.html?idxno=2032896",
+      "published_at": "20시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK하이닉스",
+      "keyword": "공정거래위원회",
+      "headline": "[한미 정상회담]“무역적자 900억달러” 청구서…韓, 반도체 신규 투자...",
+      "summary": "SK하이닉스도 440억달러 규모 투자를 추진하고 있다. 미국 측은 환영했지만 D램 공장 건설 같은 세부 사항까지 논의하지는 않았다. 정부는 이들 기업... 공정거래위원회 경쟁정책국장도 20일 출국해 USTR 관계자들과 면담한다. 통상당국에 이어 공정거래법 제·개정을 맡은 규제 설계 책임자까지 직접 협의에...",
+      "source_url": "https://www.etnews.com/20261220000054",
+      "published_at": "20시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "GS건설, 공정거래 CP 평가 4년 연속 AA…AI기반 준법관리 강화",
+      "summary": "실제로 공정거래위원회는 지난 14일 GS건설을 포함한 대형 건설사 9곳을 대상으로 재건축·재개발사업 입찰 담합과 리베이트 의혹 관련 현장조사를 진행했다. 해당 조사는 법 위반 여부를 확인하는 단계로, 위법 사실이 확정된 것은 아니다. 한편 GS건설 관계자는 “4년 연속 우수등급 획득은 공정거래...",
+      "source_url": "https://www.sportsseoul.com/news/read/1657707?ref=naver",
+      "published_at": "21시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK하이닉스",
+      "keyword": "공정거래위원회",
+      "headline": "[오경이 뽑은 증권 10대 이슈] 9000피 축포, 1.6조 과징금 찬물…'천당과...",
+      "summary": "② 단일종목 레버리지 ETF 과열…투기 조장 논란까지 지난 5월 27일 삼성전자와 SK하이닉스 등을 기초자산으로 하는 단일종목 레버리지 상장지수펀드... ⑦ 증권사 10곳 국고채 입찰 담합…조 단위 과징금 철퇴 지난 11월 공정거래위원회는 국고채 경쟁입찰 과정에서 담합한 국고채전문딜러(PD) 15곳에 총...",
+      "source_url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822435",
+      "published_at": "21시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK이노베이션",
+      "keyword": "공정거래위원회",
+      "headline": "[단독]정유사 2차 손실보전 신청 마쳐…연내 지급액이 이의신청 분수령",
+      "summary": "공정거래위원회에 따르면 지난해 국내 경질유(휘발유·경유·등유) 시장점유율은 SK에너지 28.1%, 에쓰오일(S-OIL) 25.5%, GS칼텍스 23.3%, HD현대오일뱅크 21.0... SK에너지와 HD현대오일뱅크는 각각 SK이노베이션과 HD현대를 최대주주로 두고 있다. 업계에서는 해외 주주의 이익을 고려해야 하는 에쓰오일과 GS칼텍스가...",
+      "source_url": "https://www.edaily.co.kr/News/Read?newsId=01439926645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "published_at": "21시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "[초점] '유통공룡' 올리브영의 두 얼굴···시장 지배력 어디까지",
+      "summary": "당시 무신사 행사에 참여하려는 납품업체에 올리브영이 불참을 요구했다는 의혹이 제기돼 공정위 현장조사까지 진행됐다. 그러나 조사 과정에서 위법 행위가 확인되지 않아 사건은 종결됐다. 이처럼 경쟁 플랫폼 진출을 둘러싼 논란이 이어지는 가운데 납품업체 사이에서는 거래 조건과 비용 부담에 대한...",
+      "source_url": "https://www.seoulfn.com/news/articleView.html?idxno=646235",
+      "published_at": "1일 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "[직썰 2026 결산] 내수 부진 넘는 식품업계…'디저트 유행·해외 확장' 승...",
+      "summary": "공정위 조사는 주요 원재료 시장을 넘어 가공식품과 외식 분야로도 확대됐다. 9월에는 CJ제일제당과 대상, 샘표, 풀무원, 사조대림 등 장류 업체를 대상으로 간장·된장·고추장 가격과 거래조건 담합 의혹에 대한 현장조사가 진행됐다. 설탕과 밀가루, 전분당은 제과·제빵과 음료, 가공식품 등에 폭넓게 쓰이는...",
+      "source_url": "https://www.ziksir.com/news/articleView.html?idxno=157547",
+      "published_at": "1일 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK온",
+      "keyword": "공정거래위원회",
+      "headline": "SK에코플랜트, 공정거래 자율준수 평가 4년 연속 AAA",
+      "summary": "SK에코플랜트가 공정거래위원회의 2026년 공정거래 자율준수 프로그램(CP) 평가에서 최고 등급인 AAA를 받았다. 2023년부터 4년 연속이다.... 김영식 SK에코플랜트 사장은 \"4년 연속 CP 최고등급 획득은 모든 구성원이 공정거래와 준법경영의 가치를 업무 현장에서 실천해 온 결과\"라며 \"준법경영이...",
+      "source_url": "https://www.fetv.co.kr/news/articleView.html?idxno=315648",
+      "published_at": "1일 전"
+    }
+  ],
+  "generated_at": "2026-12-20T23:35:57.035Z",
+  "_meta": {
+    "sources": [
+      "ftc.go.kr(보도자료)",
+      "ftc.go.kr(위원회 소식)",
+      "search.naver.com(뉴스)"
+    ],
+    "windowHours": {
+      "press": 48,
+      "committee": 168,
+      "news": 24
+    },
+    "gapDays": 1,
+    "committeeCandidates": 4,
+    "boards": {
+      "committee": {
+        "boardsRead": 1,
+        "boardsTotal": 1,
+        "rowsSeen": 10,
+        "matched": 4
+      },
+      "press": {
+        "boardsRead": 2,
+        "boardsTotal": 2,
+        "rowsSeen": 20,
+        "matched": 0
+      }
+    },
+    "affiliateCompanies": 28,
+    "affiliateCollected": 25,
+    "categoryCounts": {
+      "press": 0,
+      "committee": 1,
+      "news": 31
+    },
+    "collected": 61,
+    "deduped": 31,
+    "errors": []
+  }
+}
