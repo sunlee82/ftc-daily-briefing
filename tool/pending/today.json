@@ -1,0 +1,206 @@
+{
+  "id": "2026-12-26",
+  "date": "2026-12-26",
+  "title": "공정거래위원회 일일동향 (초안 — 15건, 제목 다듬기 필요)",
+  "summary": "항목을 취사선택·순서조정한 뒤 저장하면 Claude Code가 제목/요약을 다듬어 배포합니다.",
+  "competitors": [
+    "공정거래위원회"
+  ],
+  "keywords": [
+    "공정위",
+    "과징금",
+    "현장조사",
+    "담합"
+  ],
+  "items": [
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "쿠팡 제재, 미 무역법 301조 빌미 준다…디지털플랫폼 규제 통상 '역풍 ...",
+      "summary": "공정거래위원회가 쿠팡 와우 멤버십과 쿠팡이츠 무료 배달 결합을 둘러싼 끼워팔기 제재와 공정거래법 시행령 개정을 추진하는 가운데, 일관된 법리... 세미나 개회사와 좌장 인사에서는 공정위의 규제 강화 기조에 대한 우려가 제기됐다. 최승노 자유기업원 원장은 이날 공정위 등 규제 당국이...",
+      "source_url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308860",
+      "published_at": "1시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "조 단위 과징금에 고환율까지…생존 공식 바꾸는 식품업계 [2026 산업 결...",
+      "summary": "공정거래위원회가 설탕과 밀가루, 전분당 등 주요 식품 원재료 담합을 잇따라 적발하면서 올해 9월까지 식품기업에 부과된 과징금만 1조8177억원에 달했다. 기업들이 과징금 부과 처분에 불복해 소송에 나선 가운데 공정위의 조사 범위도 장류 등 가공식품으로 확대됐다. 외식 프랜차이즈업계에서는...",
+      "source_url": "https://www.kukinews.com/article/view/kuk202612220145?mtm_campaign=naver",
+      "published_at": "2시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "아시아나 없는 하늘 대한항공만 난다면?",
+      "summary": "공정거래위원회는 2022년 양사가 중복 운항하던 국내외 87개 노선 중 40개(46%)에서 운임 인상 등 경쟁제한 우려가 있다고 판단했다. 이후 유럽 노선에는 트리니티항공이, 미주 노선에는 에어프레미아와 외국 항공사들이 가세했다. 그러나 이달 중순 기준 공정위가 슬롯(공항 이착륙 권리)과 운수권 이전을...",
+      "source_url": "https://economist.co.kr/article/view/ecn202612220007",
+      "published_at": "2시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "올해 과징금 4.7조 때린 공정위… 8년치보다 많아",
+      "summary": "위원회가 올해 기업에 물린 과징금이 4조7000억원을 넘어서 역대 최대를 기록했다. 한 해 과징금이 직전 8년 치보다 많았다. 이재명 정부 첫 경쟁당국 수장인 주병기 공정거래위원장이 작년 9월 취임한 이후 대기업 불공정 행위에 대한 제재 기조를 강화한 결과라는 해석이 나온다. 25일 공정위...",
+      "source_url": "https://www.chosun.com/economy/economy_general/2026/12/26/DTSZEFGBBFAG5JXMAHBTI2IGWE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "published_at": "7시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "공정위 ‘담합 엄벌주의’… 기업들, 과징금 폭탄에 줄소송",
+      "summary": "공정위 올해 과징금 역대 최대 올해 역대 최대인 4조7000억원대 과징금을 기업들에 부과한 공정거래위원회를 두고, 기업들은 물론이고 다른 부처 의견에 귀를 닫고 과징금을 매기고 있어 관가에서도 논란이다. 거액의 과징금 청구서를 받아든 기업들이 줄소송에 나서면서, 결국은 로펌과 로펌에 나간 공정위...",
+      "source_url": "https://www.chosun.com/economy/economy_general/2026/12/26/R7GUAN2SYBEFTPYYZ7R5IO6LD4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "published_at": "8시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[2026결산-증권] 1조 클럽 5곳…KB는 과징금에 탈락",
+      "summary": "그러나 공정거래위원회가 지난 11월 11일 국고채 입찰 담합을 이유로 과징금 부과를 결정하자 KB금융지주는 같은 날 KB증권의 누적 순이익을 7419억원으로 정정했다. 3분기 순이익도 2730억원에서 591억원 순손실로 전환됐다. KB증권의 순이익 감소액은 약 3321억원으로 공정위가 부과한 과징금...",
+      "source_url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670666",
+      "published_at": "15시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "휘발유 전국서 가장 비싼 제주… 주유소 등유값은 가장 싸다",
+      "summary": "공정거래위원회는 올해 제주지역 주유소의 석유제품 판매가격 결정 과정에 대한 조사에서 해상운송비와 유류 저장비 등 추가 물류비 부담을 제주... 그러나 공정위는 지난 7월 6일 조사 결과를 발표하면서 제주지역 등유 가격이 육지 평균보다 낮은 경우가 많은 이유에 대해서는 면밀하게 파악하지...",
+      "source_url": "https://www.fnnews.com/news/202612251443277156",
+      "published_at": "17시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "헌재 거쳐 대법원 돌아온 ‘재판소원 1호’ 사건…심리불속행 등 절차 ...",
+      "summary": "녹십자는 백신 구매입찰 과정에서 담합했다는 이유로 공정거래위원회로부터 20억원대 과징금 처분을 받은 뒤 이에 불복해 행정소송을 제기했다. 이어 서울고법, 대법원에서 차례로 청구가 기각되자 지난해 12월 형사재판의 무죄 확정판결과 결론이 배치된다며 재판소원을 청구했다. 이는 헌재가 전원재판부에...",
+      "source_url": "https://www.seoul.co.kr/news/society/law/2026/12/25/20261225500113?wlog_tag3=naver",
+      "published_at": "17시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[연말기획 / 위기의 식탁②] 플랫폼 거래비용에 짓눌린 외식업계···소...",
+      "summary": "공정거래위원회는 지난 6월 배민과 쿠팡의 동의의결 절차 개시 신청을 기각한 데 이어 11월에는 총 6319억원 규모의 잠정 과징금을 부과하기로 했다. 양사가 입점업체에 경쟁 배달앱보다 불리하지 않은 가격과 할인 조건을 요구해 시장 경쟁을 제한했다고 판단한 것이다. 양사는 공정위 판단에 반발하며 법적...",
+      "source_url": "https://www.seoulfn.com/news/articleView.html?idxno=646616",
+      "published_at": "22시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "설탕·밀가루·전분당…식품 원재료 가격 담합 파문[다사다난 식품업계...",
+      "summary": "25일 업계에 따르면 공정거래위원회는 올해 2월 설탕을 시작으로 5월 밀가루, 7월 전분·전분당 가격 담합에 대해 잇달아 제재를 결정했다. 세 사건에 대해 공정위가 최초 발표한 과징금 규모만 총 1조8269억원에 달한다. 빵과 과자, 라면, 음료 등 각종 가공식품에 사용되는 원재료의 공급가격을 식품기업들이...",
+      "source_url": "https://www.newsis.com/view/NISX20261224_0003923392",
+      "published_at": "22시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "헌재, 대법원 확정판결 첫 취소… 재판소원 도입 9개월 만에 2건 인용",
+      "summary": "녹십자 사건은 공정거래위원회 입찰담합 과징금에서 시작됐다. 녹십자는 과징금에 불복해 소송을 냈지만 서울고법에서 졌고, 대법원은 지난 2월 12일 심리불속행으로 상고를 기각했다. 관련 형사재판에서는 지난해 12월 무죄가 확정된 상태였다. 녹십자는 이에 3월 재판소원을 냈다. 심리불속행은 상고 이유가...",
+      "source_url": "https://www.thepublic.kr/news/articleView.html?idxno=333086",
+      "published_at": "23시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "삼성·LG, 가전 구독 총비용 공개 압박…판매 전략 바뀌나",
+      "summary": "표시하도록 공정거래위원회에 권고했다. 가전 구독 시장이 빠르게 성장하는 데 비해 소비자가 합리적인 구매 결정을 내리는 데 필요한 가격 정보는... 공정위가 권고안을 받아들이면 양사가 구독 사업 확대에 주력해 온 냉장고·세탁기·TV까지 규제 범위에 들어간다. 규제 범위 못지않게 눈여겨볼 대목은...",
+      "source_url": "https://www.bloter.net/news/articleView.html?idxno=682424",
+      "published_at": "1일 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "[기술탈취 공방, 그 다음은 - 下] 입증난 73%·2년 제도 공백…'사전 기...",
+      "summary": "공정거래위원회는 지난 8월 협력업체가 2017년 제출한 온도센서 도면 3종을 활용해 2024년 유사 자체 도면을 작성하고 이를 경쟁업체에 넘긴 경동나비엔에 시정명령과 과징금 5억원을 부과했다. 부품 구매단가를 낮추기 위해 협력업체를 이원화하는 과정에서 법정 서면 미교부(12건)와 서면 미보존(10건)까지...",
+      "source_url": "https://www.newsian.co.kr/news/articleView.html?idxno=103840",
+      "published_at": "1일 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "도시정비 수주 60조 시대...10대 건설사 곳간 두둑['26 건설사 결산②]",
+      "summary": "공정거래위원회는 지난 14일 현대건설과 GS건설 등 9개사 본사를 현장조사했다. 내년에도 대형 사업장이 줄지어 시공사를 찾는다. 목동9단지(2조6067억원)와 7단지(3조553억원)는 각각 다음 달 11일과 18일 입찰을 마감한다. 송파구에서는 공사비 3조4487억원 규모의 잠실 장미1·2·3차가, 여의도에서는...",
+      "source_url": "https://www.newsway.co.kr/news/view?ud=2026122310571668810",
+      "published_at": "1일 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK 계열사",
+      "keyword": "공정거래위원회",
+      "headline": "[2026 취재後] 통합 대한항공 띄운 산업은행, 이젠 평가받을 때",
+      "summary": "변경, 계열사 지분 매입, 조원태 회장의 대표이사 선임 등 그룹 지배구조와 직간접적으로 연관된 중요 사안들이 다수 포함됐다. 이들 안건에 대해 산은... 하지만 2025년 대한항공과 아시아나항공은 운임 인상 한도, 공급 좌석 수 등 기업결합 승인에 따른 시정조치를 위반해 공정거래위원회로부터 총 185억 원이...",
+      "source_url": "http://www.newsdream.kr/news/articleView.html?idxno=125179",
+      "published_at": "1일 전"
+    }
+  ],
+  "generated_at": "2026-12-25T23:35:59.892Z",
+  "_meta": {
+    "sources": [
+      "ftc.go.kr(보도자료)",
+      "ftc.go.kr(위원회 소식)",
+      "search.naver.com(뉴스)"
+    ],
+    "windowHours": {
+      "press": 48,
+      "committee": 168,
+      "news": 24
+    },
+    "gapDays": 1,
+    "committeeCandidates": 4,
+    "boards": {
+      "press": {
+        "boardsRead": 2,
+        "boardsTotal": 2,
+        "rowsSeen": 20,
+        "matched": 0
+      },
+      "committee": {
+        "boardsRead": 1,
+        "boardsTotal": 1,
+        "rowsSeen": 10,
+        "matched": 4
+      }
+    },
+    "affiliateCompanies": 28,
+    "affiliateCollected": 3,
+    "categoryCounts": {
+      "press": 0,
+      "committee": 0,
+      "news": 15
+    },
+    "collected": 32,
+    "deduped": 15,
+    "errors": []
+  }
+}
