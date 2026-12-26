@@ -1,0 +1,286 @@
+{
+  "id": "2026-12-27",
+  "date": "2026-12-27",
+  "title": "공정거래위원회 일일동향 (초안 — 23건, 제목 다듬기 필요)",
+  "summary": "항목을 취사선택·순서조정한 뒤 저장하면 Claude Code가 제목/요약을 다듬어 배포합니다.",
+  "competitors": [
+    "공정거래위원회"
+  ],
+  "keywords": [
+    "공정위",
+    "과징금",
+    "현장조사",
+    "담합"
+  ],
+  "items": [
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[핀포인트] [무신사] 노이즈 마케팅 무리수…\"소비자 반감 역풍 가능성...",
+      "summary": "①공정위 조사서 올리브영 의혹 입증 한계…공정 경쟁 둘러싼 이중 잣대 논란까지 \"정확하지 않은 의혹을 공론화한 방식과 공격적인 마케팅 전략이... 26일 업계에 따르면 무신사가 올리브영의 브랜드 입점 방해 의혹을 입증하기 위해 공정거래위원회에 제출한 자료에 대해 당국은 직접적인 위법 행위를...",
+      "source_url": "https://news.dealsitetv.com/articles/180446",
+      "published_at": "33분 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[리더십] 구광모, 상속소송·파양 1심 모두 승소… 세 모녀 항소로 공방...",
+      "summary": "공정거래위원회가 4월 29일 발표한 대기업집단 지정 결과에서 LG는 공정자산총액 186조2790억원으로 재계 4위다. 1년 전 186조0650억원에서 거의 변동이... 임기는 2027년 3월 31일 끝난다. 지난해 공정위 조사에서 LG의 총수 일가 이사 등재 비율은 1.6%로 10대 그룹 중 가장 낮았다.",
+      "source_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088585",
+      "published_at": "51분 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[리더십] 한화, 창업 후 첫 재계 5위… 김동선, 2002억 공개매수로 한화...",
+      "summary": "공정거래위원회가 4월 29일 발표한 대기업집단 지정 결과에서 한화의 공정자산총액은 149조6050억원으로 집계됐다. 지난해 125조7410억원보다 약 19... 공정위가 12월 15일 공개한 자료에서 3형제 가운데 계열사 등기이사는 김 수석부회장 한 명이다. 김 회장은 등기이사를 맡지 않고 계열사 5곳에...",
+      "source_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088586",
+      "published_at": "53분 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[리더십] 롯데 3세 신유열 사장 지주 지분 0.07%",
+      "summary": "공정위의 기업결합 불허로 해제된 어피니티에쿼티파트너스와의 계약 가격 7만7115원보다 23.5% 낮다. 호텔롯데는 이 가운데 38.14%를 넘기고 8170억원을 받았다. 호텔롯데의 3분기 누적 영업이익은 2623억원으로 1년 전보다 62.5% 늘었다. 공정거래위원회가 집계한 롯데의 올해 공정자산총액은...",
+      "source_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088591",
+      "published_at": "59분 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[리더십] 정기선, 부친 지분 3.55% 받아 2대 주주… 증여세는 3400억 안팎",
+      "summary": "공정거래위원회가 올해 집계한 HD현대의 공정자산총액은 89조1800억원, 계열회사는 29개다. 재계 순위는 지난해와 같은 8위다. 공정위가 지정한 HD현대의 동일인은 정 이사장이다. 정 회장은 지난해 회장에 오르고 올해 2대 주주가 됐지만 동일인은 바뀌지 않았다. 정 회장의 대표이사 임기는...",
+      "source_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088595",
+      "published_at": "1시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "똑같이 5000만원 넣었는데…만기일에 퇴직금 계좌 보고 '깜짝' [김연지의...",
+      "summary": "공정거래위원회가 증권사들의 퇴직연금 상품 금리 담합 의혹을 조사하는 가운데 국내 최대 주가연계파생결합사채(ELB) 발행사인 한국투자증권이... 37조원 굴리는 ELB…연말 만기 집중 27일 금융투자업계에 따르면 공정위는 지난 9일 한국투자증권·미래에셋증권·NH투자증권·삼성증권·KB증권...",
+      "source_url": "https://www.hankyung.com/article/2026122411176",
+      "published_at": "1시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[2026 키워드-과징금] 국고채 담합 '1조3760억', 증권가 덮친 청구서",
+      "summary": "공정거래위원회는 지난달 11일 국고채 입찰 담합에 가담한 금융사 15곳에 총 1조6266억원의 과징금을 부과한다고 발표했다. 이 가운데 증권사 10곳에... 공정위는 PD(국고채전문딜러)로 지정된 금융사들이 약 3년6개월간 150건의 국고채 입찰 과정에서 금리와 물량에 대한 정보를 교환하고 담합했다고...",
+      "source_url": "https://www.fetv.co.kr/news/articleView.html?idxno=315940",
+      "published_at": "1시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[2026 금융 결산②] 역대급 실적에도 신뢰 '흔들'…해킹·담합·가계빚 ...",
+      "summary": "공정거래위원회는 11월 11일 국고채 경쟁입찰 과정에서 투찰금리와 물량을 합의하거나 금리 정보를 교환한 은행·증권사 15곳에 시정명령과 함께 총... 공정위 조사에 따르면 이들은 2020년 1월부터 2023년 6월까지 약 3년 6개월 동안 국고채 입찰 150건에서 투찰금리 정보를 교환했다. 이 중 145건에서는...",
+      "source_url": "https://www.newsian.co.kr/news/articleView.html?idxno=103902",
+      "published_at": "1시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "[리더십] CJ, 2029년 'CJ4우' 전환 앞두고…이선호·이경후 승계 재원 올...",
+      "summary": "㈜CJ와 CJ CGV는 계열사를 부당 지원했다며 공정거래위원회가 내린 과징금과 시정명령에 불복해 소송을 벌이고 있다. CJ ENM과 CJ라이브시티는 K-컬처밸리 사업을 놓고 경기도와 맞서 있다. 경기도가 지체상금 등 3144억원을 부과하자 5160억원 규모의 소송을 냈다. 6월에는 CJ ENM의 온라인동영상서비스...",
+      "source_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088596",
+      "published_at": "1시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "[2026 증시 결산] ⑤ '기준금리 인상·증시 급등락' 출렁였던 채권시장(...",
+      "summary": "여기에 11월 공정거래위원회가 국고채 전문딜러(PD·입찰과 유통을 맡는 금융사) 15곳에 과징금 1조6천265억원을 부과하면서 시장 위축 우려를 남겼다. 내년 1월 국고채 15.5조 발행…\"상반기 매수 기회·연초효과 주목\" 금융투자업계의 내년 금리 전망은 상고하저(상반기 고점 후 하반기 하락)가 대세다. 하나...",
+      "source_url": "https://www.yna.co.kr/view/AKR20261225024700008?input=1195m",
+      "published_at": "1시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[격변 2026] 소설 전성시대 속 새로운 독서 문화…AI 시대 마주한 출판계",
+      "summary": "공정거래위원회는 지난 4월 이들 제지사가 2021년 2월부터 2024년 12월까지 7차례에 걸쳐 인쇄용지 기준가격을 인상하거나 할인율을 축소하는 방식으로... 출판계는 추가 담합 가능성을 제기하며 공정위에 관련 의혹을 신고한 것으로 알려졌다. 출판계는 반복되는 인쇄용지 가격 인상이 제작비 부담을 키워 신간...",
+      "source_url": "https://www.dailian.co.kr/news/view/1730655/?sc=Naver",
+      "published_at": "2시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "‘성남시장 초심’ 소환한 李대통령…“마지막 한순간까지 일을 하고 싶...",
+      "summary": "공직사회의 적극행정도 독려했다. 올해 공정거래위원회의 과징금 부과액이 4조 7000억 원에 달했다는 언론 보도를 공유하며 “공정위가 법대로 원칙대로 열심히 일한 성과입니다”라고 평가한 이 대통령은 추가 인력 확충과 적극행정에 대한 보상 방침도 밝혔다.",
+      "source_url": "https://www.sedaily.com/article/20131209?ref=naver",
+      "published_at": "2시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "‘SNS 정치’ 재가동한 李대통령, 핵잠·소버린 AI 앞세워 ‘자립’ 드라...",
+      "summary": "올해 공정거래위원회가 기업에 부과한 과징금(4조7853억원)이 직전 8년치 합계를 넘어섰다는 보도를 링크하며 “법대로, 원칙대로 열심히 일한 성과”라고 격려했다. 현 정부 들어 인력을 늘렸음에도 격무에 시달리는 공정위 인력을 향후 추가 증원하겠다고도 약속했다.",
+      "source_url": "https://www.dt.co.kr/article/12102454?ref=naver",
+      "published_at": "3시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "담합",
+      "headline": "[2026결산-⑦정유·석화] GS·에쓰오일 '고유가' 수혜…HD현대·롯데 사업...",
+      "summary": "지난 7월 검찰이 HD현대오일뱅크를 가격 담합 혐의로 기소한 데 이어 공정거래위원회는 지난 10월 SK에너지와 HD현대오일뱅크의 휘발유·경유·등유 가격 담합 혐의에 대한 심의 절차에 착수했다. 공정위가 파악한 관련 매출액은 약 44조원으로 법 위반 여부와 제재 수준은 향후 심의를 거쳐 결정된다....",
+      "source_url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098831",
+      "published_at": "3시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "국회 탄핵소추단 27일 첫 합동 간담회 이 대통령 침묵 속 여야 대치",
+      "summary": "정부의 대국민 AI 서비스 '모두의 AI' 활용을 독려하고 핵추진잠수함 건조 절차를 시작했다는 소식을 전했으며, 공정거래위원회의 과징금 성과를 언급하기도 했다. 이 대통령은 예금보험공사 신입사원 공개채용 합격자들이 첫 출근을 앞두고 입사를 대거 포기했다는 보도를 두고 \"35명중 6명이 출근 포기이면...",
+      "source_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088556",
+      "published_at": "8시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "이 대통령, AI부터 핵잠·지방이전까지 광폭 SNS...탄핵엔 말 아껴",
+      "summary": "이어 핵추진잠수함 건조 절차를 시작했다는 소식과 함께 자력 방위 기조를 내세웠고, 공정거래위원회의 과징금 성과를 언급하며 공로를 치하하고 인력 확충을 약속하기도 했습니다. 앞서 공개회의를 통해 밝혔듯 공공기관은 국가 발전을 위해 존재하는 거라며 지방 이전에 대한 추진 기조도 분명히 했는데...",
+      "source_url": "https://www.ytn.co.kr/_ln/0101_202612270003328069",
+      "published_at": "8시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "6억대 KFC, 1억대 맘스터치...같은 치킨, 다른 창업 공식",
+      "summary": "맘스터치는 2024년 부당한 거래 거절과 가맹계약 해지, 가맹점사업자단체 활동 방해 등으로 공정거래위원회로부터 시정명령과 과징금 3억원을 부과받았다. 당시 맘스터치는 공정위 심의 결과를 존중한다면서도 부당한 계약 해지 등에 관한 회사 측의 소명이 받아들여지지 않은 데 유감을 표했다. 올해...",
+      "source_url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322721",
+      "published_at": "8시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "담합",
+      "headline": "신현영 민주당 대변인, 32개 대학 시국선언 등 5개 현안 논평",
+      "summary": "이어 “헌법재판소는 녹십자 백신 담합 사건에서, 같은 사안을 두고 형사재판과 행정재판의 판단이 엇갈렸는데도... “교육부와 공정거래위원회 역시 사교육 업체의 불공정 거래 소지와 소비자 권익 침해 여부를 철저히 살펴야...",
+      "source_url": "http://www.breaknews.com/1264236",
+      "published_at": "10시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "담합",
+      "headline": "과징금 4.7조원에 흡족한 이재명…칼로 만든 개혁의 함정[청와대 머니워...",
+      "summary": "지난 8월 25일 국무회의에서 배달 플랫폼의 독과점 문제를 논의하면서 “공정거래위원회가 압박만 해서 해결할 문제는 아니고, 그건 하나의 수단”이라며 실질적인 경쟁체제 구축을 주문했다. 지난 2월에는 가격 담합을 적발한 검찰을 격려하면서 부당하게 오른 물가를 원상 복구할 방안도 마련하라고...",
+      "source_url": "https://www.edaily.co.kr/News/Read?newsId=01357926645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "published_at": "17시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "담합",
+      "headline": "[인터뷰] 대법원 판결 취소 이끈 박해식 변호사 \"재판 예측 가능성·법적...",
+      "summary": "공정거래위원회(공정위)도 2023년 GC녹십자에 시정명령과 과징금 20억 3500만 원을 부과했다. 그런데 형사재판과 행정재판에서 엇갈린 결과가 나왔다. 형사... 단계부터 공정거래법 위반 가능성을 검토하는 내부통제를 강화해야 한다고 강조했다. 박 변호사는 \"담합을 사후적으로 적발하고 제재하는 것도...",
+      "source_url": "https://bizhankook.com/articles/park-hae-sik-supreme-court-ruling.html",
+      "published_at": "18시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "담합",
+      "headline": "한 해에 8년치 과징금 물린 공정위, 더 세진다",
+      "summary": "이재명 대통령이 역대 최대 규모의 과징금을 부과한 공정거래위원회에 힘을 실었다. 올해 한 해 기업에 부과한 과징금이 직전 8년간의 누적액을... 가장 규모가 큰 사건은 지난달 제재가 이뤄진 금융권의 국고채 입찰 담합이다. 공정위는 은행·증권사 등 15개 금융사가 2020년 1월부터 2023년 6월까지 국고채...",
+      "source_url": "https://economist.co.kr/article/view/ecn202612260005",
+      "published_at": "18시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK㈜",
+      "keyword": "공정거래위원회",
+      "headline": "골드만삭스에 넘어가는 '티맵'⋯1500만 이용자 정보 어떻게?",
+      "summary": "특히 SK스퀘어가 기존 재무적투자자들의 지분을 매입하는 데 4028억원을 투입하는 만큼 6000억원의 매각대금 가운데 이번 지분 매입 비용을 제외한 금액은 약 1972억원에 그친다. 이번 매각은 공정거래위원회의 기업결합 심사 등을 거쳐 마무리될 예정이다.",
+      "source_url": "https://www.autodaily.co.kr/news/articleView.html?idxno=603245",
+      "published_at": "22시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK스퀘어",
+      "keyword": "공정거래위원회",
+      "headline": "골드만삭스, 티맵모빌리티 지분 81.5% 6000억원에 인수",
+      "summary": "또 AI 기반 차량을 위한 차세대 내비게이션도 개발한다. SK스퀘어는 AI·반도체 중심의 포트폴리오 재편 기조에 맞춰 매각을 결정했으며 앞으로도 AI와 데이터 사업에서 티맵과 지속적으로 협력해 나갈 것이라고 밝혔다. 최종 완료까지는 공정거래위원회의 기업결합 심사가 남아 있다.",
+      "source_url": "https://www.thelec.kr/news/articleView.html?idxno=67408",
+      "published_at": "23시간 전"
+    }
+  ],
+  "generated_at": "2026-12-26T23:35:55.157Z",
+  "_meta": {
+    "sources": [
+      "ftc.go.kr(보도자료)",
+      "ftc.go.kr(위원회 소식)",
+      "search.naver.com(뉴스)"
+    ],
+    "windowHours": {
+      "press": 48,
+      "committee": 168,
+      "news": 24
+    },
+    "gapDays": 1,
+    "committeeCandidates": 4,
+    "boards": {
+      "committee": {
+        "boardsRead": 1,
+        "boardsTotal": 1,
+        "rowsSeen": 10,
+        "matched": 4
+      },
+      "press": {
+        "boardsRead": 2,
+        "boardsTotal": 2,
+        "rowsSeen": 20,
+        "matched": 0
+      }
+    },
+    "affiliateCompanies": 28,
+    "affiliateCollected": 15,
+    "categoryCounts": {
+      "press": 0,
+      "committee": 0,
+      "news": 23
+    },
+    "collected": 47,
+    "deduped": 23,
+    "errors": []
+  }
+}
