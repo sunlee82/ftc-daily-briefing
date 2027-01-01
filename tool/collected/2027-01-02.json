@@ -1,0 +1,306 @@
+{
+  "id": "2027-01-02",
+  "date": "2027-01-02",
+  "title": "공정거래위원회 일일동향 (초안 — 25건, 제목 다듬기 필요)",
+  "summary": "항목을 취사선택·순서조정한 뒤 저장하면 Claude Code가 제목/요약을 다듬어 배포합니다.",
+  "competitors": [
+    "공정거래위원회"
+  ],
+  "keywords": [
+    "공정위",
+    "과징금",
+    "현장조사",
+    "담합"
+  ],
+  "items": [
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "[다음주 재정경제부 등 경제부처 일정]",
+      "summary": "(그랜드인터컨H) [공정거래위원회] *1월4일(월) ▲09:00 위원장·부위원장 정부 시무식 (6동 대강당) ▲10:10 위원장·부위원장 위원회 시무식... (금) ※공정거래법 시행령 및 과징금 고시 입법·행정예고(참고) [과학기술정보통신부] *1월4일(월) ▲09:00 부총리 1차관 2차관 본부장 정부 시무식...",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452195",
+      "published_at": "33분 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "20조 빅딜 불발…네이버·두나무의 잃어버린 13개월",
+      "summary": "공정거래위원회의 이번 결정으로 1년 넘는 시간을 기다렸던 네이버와 두나무는 사안을 원점에서 다시 봐야 할 처지가 됐습니다. 이번 결정을 놓고... 하지만 공정위 심사가 길어지면서 당초 2026년 6월로 예정됐던 주식교환 일정은 세 차례나 연기됐고, 결국 13개월 만에 기업결합 불허라는 결론이 나왔습니다....",
+      "source_url": "https://biz.sbs.co.kr/article_hub/20000356166?division=NAVER",
+      "published_at": "34분 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "4대 금융 순익 20조 눈앞…과징금 청구서만 1조848억",
+      "summary": "2일 금융위원회와 공정거래위원회의 지난해 3대 대형 금융권 제재 사건을 분석한 결과 과징금 부과액은 총 2조2698억원으로 집계됐다. 과태료... ◆금융위·공정위 나란히 역대 최대 제재 지난해 3대 사건에서 금융권에 가장 많은 과징금을 부과한 곳은 금융당국이 아닌 경쟁당국이었다. 공정위는...",
+      "source_url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908712",
+      "published_at": "35분 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[두나무 투자 쇼크] 네이버 결합 막힌 두나무…송치형·김형년·투자자...",
+      "summary": "31일 금융감독원 전자공시시스템에 따르면 두나무와 네이버파이낸셜은 전날 공정거래위원회의 기업결합 불허 결정에 따라 주식교환 비율과 일정 등을... 네이버와 네이버파이낸셜, 두나무는 공동 입장문을 내고 공정위의 기업결합 불허 결정에 유감을 표했다. 이들 회사는 공정위 결정의 내용과 근거를...",
+      "source_url": "https://dealsite.co.kr/articles/175678",
+      "published_at": "1시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "네이버·두나무 결합 불허 후폭풍…여당 의원·前 금감원장도 쓴소리",
+      "summary": "공정거래위원회의 네이버파이낸셜과 두나무 기업결합 불허 결정을 두고 산업계뿐 아니라 여당 의원과 전직 금융당국 수장도 공개적으로 비판에 나섰다.... 그는 공정위가 과거 대한항공과 아시아나항공, 카카오와 SM엔터테인먼트의 기업결합 당시 경쟁제한 우려에도 시정조치를 조건으로 승인한 사례를...",
+      "source_url": "https://www.news1.kr/finance/blockchain-fintech/6404547",
+      "published_at": "1시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "삼성SDI 채용·연봉·복지… 최주선 대표와 ESS 흑자 전환",
+      "summary": "올해 1월에는 공정거래위원회가 기흥사업장에 현장조사를 나와 하도급 거래와 기술자료 유용 여부를 점검했습니다. 국내에서는 2026년 단체교섭이 진행 중이고 노조는 고정 연장근로 폐지와 유급휴가 확대를 요구합니다. 삼성SDI는 4분기에도 흑자 기조를 이어가겠다고 밝혔습니다. 미국 LFP 생산...",
+      "source_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089678",
+      "published_at": "1시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[데스크에서] 점쟁이 노릇하는 ‘관치 경제’",
+      "summary": "3줄 요약 ㆍ네이버·두나무 기업 결합 전면 불허 ㆍ이종 기업 간 결합 불허 첫 사례 ㆍ핀테크 업계 관치 경제라며 비판 “조건부 승인으로 생각하고 있었는데 당황스럽네요.” 공정거래위원회가 네이버·두나무의 기업 결합을 불허한 지난달 30일 두나무 관계자는 말을 잇지 못했다. 공정위가 기업 결합을...",
+      "source_url": "https://www.chosun.com/opinion/desk/2027/01/01/M3U3T6ZENZDZLH7ANY2PREVE7U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "published_at": "8시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "‘거상’ 운영사 공정위 신고…운영자 계정이 주간 순위 1위, 유료 아이...",
+      "summary": "온라인 게임 ‘천하제일상 거상’의 주간 순위 경쟁에서 1위를 차지한 캐릭터가 운영자 계정이었던 사실이 드러나 운영사가 공정거래위원회 신고... 협회는 12월 31일 ‘거상’ 운영사 에이케이인터렉티브를 전자상거래법 위반 혐의로 공정위에 신고했다고 밝혔다. 운영자 캐릭터가 순위 경쟁에 참여한 사실을...",
+      "source_url": "https://www.wikitree.co.kr/articles/1188328",
+      "published_at": "10시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "\"작은 불편부터 고쳐 온 결과\" 산림복지진흥원, 공정위 '소비자중심경영...",
+      "summary": "김종남 한국산림복지진흥원장이 12월 31일 한국산림복지진흥원 본원에서 공정거래위원회로부터 받은 소비자중심경영(CCM) 기관 지정확인서를 들고 기념촬영을 하고 있다. 컨슈머타임스=안성렬 기자 | 산림청 한국산림복지진흥원이 공정거래위원회로부터 '소비자중심경영(CCM) 기관'으로 재지정됐다. 이번...",
+      "source_url": "https://www.cstimes.com/news/articleView.html?idxno=734075",
+      "published_at": "13시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "백화점·쇼핑몰·마트 판매수수료의 민낯… 힘없는 납품업체가 더 낸다",
+      "summary": "공정거래위원회가 매년 판매수수료 실태를 조사하고 있는데도 그 격차는 되레 벌어졌다. # 왜 힘없는 업체가 더 많은 비용을 부담하는 걸까. 우리는... 공정위는 이번 실태 조사 결과를 바탕으로 판매수수료 등 납품업체의 부담이 커진 항목의 거래 관행을 점검하고, 불공정행위를 집중 감시할 방침이다....",
+      "source_url": "https://www.thescoop.co.kr/news/articleView.html?idxno=312819",
+      "published_at": "13시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "[신년기획 / 붉은 양의 승부사들 ④] 제동 걸린 이해진, 다시 뛰는 김택...",
+      "summary": "공정거래위원회가 네이버의 금융 자회사 네이버파이낸셜과 국내 최대 가상자산거래소 업비트 운영사인 두나무의 기업결합을 불허한다고... ◇ 공정위가 막아선 양띠 동맹···13개월 만에 결합 불허 = 공정위는 지난해 12월 30일 네이버파이낸셜과 두나무의 기업결합이 국내 온라인 간편결제시장과...",
+      "source_url": "https://www.seoulfn.com/news/articleView.html?idxno=647413",
+      "published_at": "14시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "공정위",
+      "headline": "제약 유통의 두 얼굴…거래 만족도 1위, 불공정 경험은 증가",
+      "summary": "메디파나뉴스가 공정거래위원회의 2025년과 2026년 대리점거래 서면실태조사 결과를 비교 분석한 결과, 제약·의료기기 업종은 전체 산업 평균보다 양호한 거래환경을 유지하고 있으나 세부 지표에서는 엇갈린 흐름을 보였다. 공정위가 지난해 12월 31일 발표한 이번 조사는 22개 업종의 공급업체 553곳과...",
+      "source_url": "https://www.medipana.com/news/articleView.html?idxno=425649",
+      "published_at": "15시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "중세교회법까지 찾아 절차 허점 파고들었죠",
+      "summary": "2020년 8월 검찰(공소청)의 형사 기소와 2023년 공정거래위원회의 과징금 약 20억원 제재가 이어졌다. 형사사건과 행정사건은 법원에서 엇갈렸다. 녹십자는 1심 유죄를 받았지만 2024년 7월 2심에서 무죄로 뒤집혔고 이듬해 확정됐다. 반면 무죄 판결이 나온 이후인 2025년 10월 서울고법은 공정위의 과징금 부과에...",
+      "source_url": "https://www.mk.co.kr/article/12247792",
+      "published_at": "15시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "최태원",
+      "keyword": "공정거래위원회",
+      "headline": "[CEO풍향계] '양띠 주식부자' 이해진…'피감기관 직행' 이세훈",
+      "summary": "다만 막대한 AI 투자 부담과 주가 부진 속에 수익성을 입증해야 하는 데다, 가상자산 거래소 '업비트' 운영사 두나무와의 결합 계획도 공정거래위원회의... 먼저, 최태원 대한상공회의소 회장은 수출 성과를 기술과 사람에 재투자해 국민이 체감하는 성장을 이루자고 역설했는데요. 손경식 한국경영자총협회...",
+      "source_url": "http://www.yonhapnewstv.co.kr/news/MYH20270101135724OQv",
+      "published_at": "17시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "수출 1조 달러의 그늘... 주병기가 꺼내든 '양극화 해법' 4가지",
+      "summary": "▲ 주병기 공정거래위원장이 2026년 10월 12일 국회 정무위원회에서 열린 공정거래위원회 국정감사에서 의원 질의에 답변하고 있다. ⓒ 남소연 \"재벌... 국고채 입찰 담합에 대해선 공정위 출범 이후 최대 규모의 과징금을 물리기도 했다. 올해는 식품과 에너지, 교육, 주거 등 국민 생활과 밀접한 분야를 집중...",
+      "source_url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299297&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+      "published_at": "18시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "[신년사] 공정위, 독과점·담합 뿌리 뽑는다…법·제도 정비·디지털 경...",
+      "summary": "공정거래위원회가 독과점과 담합 등 시장의 불공정 거래 관행을 근절하기 위한 법·제도 정비에 올해도 속도를 낸다. 민생경제 부담을 가중하는... 특히 국고채 입찰 담합에는 공정위 역사상 최대 규모의 과징금을 부과했다. 배달앱 분야의 불공정행위와 대기업집단의 부당지원행위에도 제재를 가하는 등 민생과...",
+      "source_url": "https://www.mediapen.com/news/view/1148404",
+      "published_at": "22시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK 계열사",
+      "keyword": "공정거래위원회",
+      "headline": "[BDN MZ지수] 삼성, 주요 그룹중 2026년 '2030지수' 1위...\"삼성스토어 방...",
+      "summary": "지수 조사 대상은 공정거래위원회의 2026년 공시대상기업집단 자산 순위 상위 11개 그룹(삼성, SK, 현대차, LG, 롯데, 한화, HD현대, GS, 신세계, 농협... 이번 지수는 '삼성', 'SK(에스케이)', '현대차(현대자동차)', 'LG(엘지)', 'GS(지에스)', '농협'처럼 그룹 이름이 들어간 게시물을 기준으로 산출해 계열사...",
+      "source_url": "https://www.thebigdata.co.kr/view.php?ud=202701010923043731d0a8833aad_23",
+      "published_at": "22시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "주병기 “과징금 상한을 선진국 수준으로”…조사 불응 제재도 강화[신...",
+      "summary": "새해 과징금 상한을 선진국 수준으로 높이고 조사 불응에 대한 제재를 강화하겠다고 밝혔다. 식품·에너지·교육·주거 등 민생 밀접 분야의 불공정행위와 대기업집단의 부당내부거래를 집중 감시하는 한편 노동시장의 경쟁법적 문제에도 대응한다는 방침이다. 주병기 공정거래위원장 (사진=공정거래위원회) 주...",
+      "source_url": "https://www.edaily.co.kr/News/Read?newsId=01961446648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "published_at": "23시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "주병기 “노동에 충분한 대가 지급해야”...새해 담합·재벌 넘어 노동...",
+      "summary": "공정거래위원회가 올해 식품·에너지 등 민생 밀접 분야의 담합과 독과점 감시를 강화하고 노동시장까지 경쟁법 집행 범위를 넓힌다. 대기업집단의 부당내부거래와 총수일가 사익편취를 엄정 제재하는 한편 과징금 상한 상향과 전속고발제 개편 등 공정거래법 집행체계 개편을 위한 입법에도 속도를 낸다. 주병기...",
+      "source_url": "https://www.sedaily.com/article/20133207?ref=naver",
+      "published_at": "23시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "[신년사] 주병기 \"과징금 상한 상향·전속고발제 개편 추진\"",
+      "summary": "주병기 공정거래위원장이 2027년 과징금 상한 상향과 전속고발제 개편, 경제적 약자의 협상력 강화 등 주요 입법과제를 추진하겠다고 밝혔다. 주 위원장은... 주병기 공정거래위원장이 지난달 22일 서울 종로구 정부서울청사에서 열린 민생침해 불법행위 공동 대응을 위한 금융위원회-공정거래위원회-국세청...",
+      "source_url": "https://www.newspim.com/news/view/20261231000818",
+      "published_at": "23시간 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "하나금융지주 채용·연봉·복지… 함영주 회장과 3분기 역대 최대",
+      "summary": "금융당국은 지난 11월 홍콩 H지수 ELS 불완전판매로 하나은행에 과징금 924억7500만원과 기관경고를 부과했습니다. 같은 달 공정거래위원회는 국고채 입찰 담합으로 하나은행에 254억6200만원의 과징금을 부과했습니다. 두 건을 합치면 1179억3700만원입니다. 올해 금감원 제재는 8건으로 은행권에서 가장...",
+      "source_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089580",
+      "published_at": "1일 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "과징금",
+      "headline": "불공정 하도급거래 피해업체 새해부터 구제제도 강화한다",
+      "summary": "공정거래위원회는 이를 통해 하도급·가맹·유통 등 6개 분야에서 불공정거래 피해를 입은 중소기업과 소상공인을 대상으로 한국공정거래조정원을 통한... 피해기업이 공정위에 신고해 법 위반 사실이 인정되더라도 원도급사에 부과된 과징금은 국고로 귀속된다. 피해기업은 손해를 보전받기 위해 별도의...",
+      "source_url": "https://www.koscaj.com/news/articleView.html?idxno=328342",
+      "published_at": "1일 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "공정거래위원회",
+      "keyword": "현장조사",
+      "headline": "[EBN 칼럼] 기업 법무팀 메모 한 장의 무게",
+      "summary": "현장조사를 받는 기업 입장에서, 가장 신경 쓰이는 자료가 뜻밖에 드러난 법무팀의 검토 메모인 경우가 있다. \"법 위반 소지가 있으니 구조를 보완해야... 20여 년의 공직을 마치고 최근에는 변호사로 국세청과 공정거래위원회, 개인정보보호위원회 등의 조사를 기업 쪽에서 지켜보고 있다. 공직에 있을 때는...",
+      "source_url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735500",
+      "published_at": "1일 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK텔레콤",
+      "keyword": "공정거래위원회",
+      "headline": "[신년특집] 반도체·자동차 그다음은 로봇...삼성·현대차의 미래 승부...",
+      "summary": "2024년 말에는 콜옵션 행사를 결정했으며 2025년 3월 5일 공정거래위원회의 기업결합 승인을 받은 뒤 같은 달 12일 지분 인수 절차를 완료했다. 이를... 앞서 지난해 7월 SK텔레콤과 SK하이닉스, SK AX 등은 국내 피지컬 AI·로보틱스 스타트업 8개사와 제조·물류·서비스 분야의 공동 실증 및 로봇 학습용 데이터...",
+      "source_url": "https://www.getnews.co.kr/news/articleView.html?idxno=892567",
+      "published_at": "1일 전"
+    },
+    {
+      "category": "news",
+      "category_label": "뉴스 보도내용",
+      "competitor": "SK㈜",
+      "keyword": "공정거래위원회",
+      "headline": "새해 대박 나세요…독점하지 않을 만큼만 [기자수첩-증권]",
+      "summary": "새해를 이틀 앞두고 국내 가상자산 업계가 받아든 소식은 공정거래위원회의 두나무와 네이버파이낸셜 기업결합 불허 결정이었다. 가상자산 시장 침체에... 해외 가상자산 거래소 바이낸스가 삼성전자와 SK하이닉스 주가를 기초자산으로 한 파생상품까지 선보이는 동안 국내에서는 일반법인이 언제쯤 가상자산...",
+      "source_url": "https://www.dailian.co.kr/news/view/1734404/?sc=Naver",
+      "published_at": "1일 전"
+    }
+  ],
+  "generated_at": "2027-01-01T23:35:55.499Z",
+  "_meta": {
+    "sources": [
+      "ftc.go.kr(보도자료)",
+      "ftc.go.kr(위원회 소식)",
+      "search.naver.com(뉴스)"
+    ],
+    "windowHours": {
+      "press": 48,
+      "committee": 168,
+      "news": 24
+    },
+    "gapDays": 1,
+    "committeeCandidates": 4,
+    "boards": {
+      "committee": {
+        "boardsRead": 1,
+        "boardsTotal": 1,
+        "rowsSeen": 10,
+        "matched": 4
+      },
+      "press": {
+        "boardsRead": 2,
+        "boardsTotal": 2,
+        "rowsSeen": 20,
+        "matched": 0
+      }
+    },
+    "affiliateCompanies": 28,
+    "affiliateCollected": 12,
+    "categoryCounts": {
+      "press": 0,
+      "committee": 0,
+      "news": 25
+    },
+    "collected": 42,
+    "deduped": 25,
+    "errors": []
+  }
+}
